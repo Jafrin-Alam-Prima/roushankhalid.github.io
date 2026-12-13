@@ -36,16 +36,15 @@
     {
       "num": "01",
       "title": "Software & Backend Systems",
-      "description": "Building the core backend services, APIs, and databases that keep software systems fast and dependable.",
+      "description": "Designing resilient backend architectures, cloud-native services, async job pipelines, and high-throughput databases built for scale.",
       "focus": [
-        "Python Backend",
-        "FastAPI & Flask",
-        "REST APIs",
-        "Database Design",
-        "Background Queues",
-        "Docker",
+        "Python & FastAPI",
+        "Cloud Infrastructure",
+        "Distributed Queues",
+        "PostgreSQL & Redis",
+        "Docker & Kubernetes",
         "Offline-First Sync",
-        "System Integration"
+        "CI/CD & Observability"
       ]
     },
     {
@@ -65,29 +64,28 @@
     {
       "num": "03",
       "title": "Applied AI & Machine Learning",
-      "description": "Building smart software features that can search documents, understand text and images, and automate tasks.",
+      "description": "Building production AI systems—from document Q&A (RAG) and multi-agent pipelines to crop disease detection and remedy engines.",
       "focus": [
-        "Large Language Models",
-        "RAG Search",
-        "AI Agents",
-        "Text Processing (NLP)",
+        "LLMs & RAG",
+        "Multi-Agent Pipelines",
+        "Vector Databases",
         "Computer Vision",
-        "Multimodal AI",
-        "Model Testing"
+        "NLP & Embeddings",
+        "Eval & Guardrails",
+        "Inference Optimization"
       ]
     },
     {
       "num": "04",
       "title": "Research & Analysis",
-      "description": "Testing new ideas carefully, measuring what works with real data, and sharing clear results.",
+      "description": "Conducting controlled experiments, cross-lingual evaluations, and XAI interpretability studies backed by reproducible metrics.",
       "focus": [
-        "Applied ML Research",
-        "Running Experiments",
-        "Data Analysis",
-        "Model Evaluation",
+        "Benchmarking & Eval",
         "Explainable AI (XAI)",
-        "Multilingual AI",
-        "Data Visualization",
+        "Multilingual NLP",
+        "Experiment Design",
+        "Statistical Analysis",
+        "Dataset Curation",
         "Lab Collaboration"
       ]
     }
