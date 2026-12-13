@@ -51,15 +51,15 @@
     {
       "num": "02",
       "title": "Product Development",
-      "description": "Connecting technical work with real user needs, business goals, and practical everyday constraints.",
+      "description": "Identifying the Ideal Customer Profile (ICP), validating problems early, aligning go-to-market (GTM) execution, and ensuring every build delivers real value.",
       "focus": [
-        "Problem Discovery",
+        "ICP Identification",
+        "Product Validation",
+        "GTM Alignment",
         "Rapid Prototyping",
         "User Workflows",
         "Feature Ownership",
-        "Technical Planning",
-        "Team Collaboration",
-        "Production Reliability"
+        "Value Delivery"
       ]
     },
     {
@@ -130,9 +130,9 @@
     {
       "num": "02",
       "title": "Product Engineering",
-      "tagline": "User-First Building & Ownership",
-      "description": "Turning user needs into working features, rapid prototypes, and reliable products.",
-      "tags": ["Rapid Prototyping", "User Workflows", "Feature Ownership", "Product Planning"]
+      "tagline": "ICP, Validation & GTM",
+      "description": "Identifying the right ICP, validating problems early, aligning GTM strategy, and shipping products with real value.",
+      "tags": ["ICP & Validation", "GTM Strategy", "Rapid Prototyping", "Value Delivery"]
     },
     {
       "num": "03",
