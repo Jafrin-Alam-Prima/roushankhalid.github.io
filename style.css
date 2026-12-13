@@ -634,7 +634,6 @@ ul {
   .hero-stage::before,
   .hero-orbit-dot,
   .hero-stage-frame::before,
-  .hero-stage-frame::after,
   .about-visual-img {
     animation: none !important;
   }
@@ -935,6 +934,10 @@ ul {
 .hero-profile-card:hover .hero-stage-frame {
   transform: translateY(-2px);
   border-color: var(--forest);
+}
+
+.hero-mobile-orbits {
+  display: none;
 }
 
 .hero-stage-img-wrap {
@@ -2557,7 +2560,7 @@ ul {
     width: 100%;
     height: auto;
     max-width: 100%;
-    padding: 1.75rem 1.05rem 1.05rem;
+    padding: 2.2rem 1.05rem 1.05rem;
     gap: 0.85rem;
     border-radius: var(--radius-md);
   }
@@ -2590,20 +2593,52 @@ ul {
     will-change: transform;
   }
 
-  .hero-stage-frame::after {
-    content: '';
+  .hero-mobile-orbits {
+    display: block;
     position: absolute;
-    left: 50%;
-    top: 50%;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .hero-mobile-dot--1 {
     width: 10px;
     height: 10px;
-    border-radius: 50%;
     background: var(--forest);
     box-shadow: 0 0 0 3px rgba(36, 60, 53, 0.16), 0 0 10px rgba(36, 60, 53, 0.28);
+    --orbit-start: 0deg;
+    --orbit-duration: 14s;
     --orbit-radius: var(--mobile-orbit-radius);
-    pointer-events: none;
-    animation: hero-planet-orbit 14s linear infinite;
-    will-change: transform;
+  }
+
+  .hero-mobile-dot--2 {
+    width: 8px;
+    height: 8px;
+    background: var(--emerald-live);
+    box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.18), 0 0 9px rgba(5, 150, 105, 0.30);
+    --orbit-start: 115deg;
+    --orbit-duration: 19s;
+    --orbit-radius: var(--mobile-orbit-radius);
+  }
+
+  .hero-mobile-dot--3 {
+    width: 11px;
+    height: 11px;
+    background: var(--forest-vivid);
+    box-shadow: 0 0 0 3px rgba(183, 201, 181, 0.55), 0 0 10px rgba(27, 79, 66, 0.28);
+    --orbit-start: 230deg;
+    --orbit-duration: 16s;
+    --orbit-radius: var(--mobile-orbit-radius);
+  }
+
+  .hero-mobile-dot--4 {
+    width: 8px;
+    height: 8px;
+    background: var(--sage-deep);
+    box-shadow: 0 0 0 3px rgba(47, 90, 56, 0.16), 0 0 9px rgba(47, 90, 56, 0.24);
+    --orbit-start: 45deg;
+    --orbit-duration: 24s;
+    --orbit-radius: calc(var(--mobile-orbit-radius) + 12px);
   }
 
   .hero-actions {
