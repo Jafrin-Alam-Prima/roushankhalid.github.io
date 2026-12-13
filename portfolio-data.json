@@ -90,8 +90,8 @@
     },
     {
       "title": "Solving Real User Problems",
-      "statement": "Building software that holds up under challenging real-world conditions, from AgriTech disease detection and remedy recommendations to offline-first field sync and document verification.",
-      "detail": "Built an AgriTech AI product for crop disease detection, remedy suggestions, and recommendations alongside offline-first mobile sync with zero lost records."
+      "statement": "Engineering software for demanding real-world environments—combining vision-based diagnostics, actionable recommendation engines, offline-first sync, and automated verification.",
+      "detail": "Delivered zero-loss offline field sync, automated diagnostics, and reliable decision support in low-connectivity environments."
     },
     {
       "title": "Turning AI Ideas into Products",
@@ -143,10 +143,10 @@
     {
       "date": "December 2025 – Present • Dhaka, Bangladesh",
       "title": "AI & Software Engineer, R&D • Kamal-Paterson Ltd. | KPCloud",
-      "description": "Building product features, backend services, and AI tools including an AgriTech product for disease detection, remedy suggestions, and recommendations, alongside LLM/RAG search, database design, FastAPI services, and offline-first mobile sync.",
+      "description": "Architecting production backend services and applied AI systems including LLM/RAG search, vision-based diagnostics and recommendations, FastAPI services, and offline-first mobile sync.",
       "tags": [
-        "AgriTech AI (Disease & Remedy)",
-        "Product Feature R&D",
+        "Applied AI & Vision",
+        "Decision Systems",
         "LLM & RAG Search",
         "FastAPI Backend",
         "Offline-First Mobile Sync",
