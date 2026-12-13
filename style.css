@@ -2691,6 +2691,18 @@ ul {
     height: 155px;
   }
 
+  .hero-stage-role {
+    font-size: 0.74rem;
+  }
+
+  .hero-stage-status {
+    font-size: 0.76rem;
+  }
+
+  .hero-stage-city {
+    font-size: 0.72rem;
+  }
+
   .hero-highlight-num {
     font-size: 0.92rem;
   }
