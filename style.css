@@ -631,6 +631,8 @@ ul {
   .hero-social-row,
   .hero-profile-card,
   .hero-focus-strip,
+  .hero-stage::before,
+  .hero-orbit-dot,
   .about-visual-img {
     animation: none !important;
   }
@@ -797,6 +799,24 @@ ul {
   position: relative;
 }
 
+@keyframes hero-orbit-spin {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes hero-planet-orbit {
+  from {
+    transform: translate(-50%, -50%) rotate(var(--orbit-start, 0deg)) translateY(calc(-1 * var(--orbit-radius, clamp(242.5px, 21.25vw, 287.5px))));
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(calc(var(--orbit-start, 0deg) + 360deg)) translateY(calc(-1 * var(--orbit-radius, clamp(242.5px, 21.25vw, 287.5px))));
+  }
+}
+
 .hero-stage::before {
   content: '';
   position: absolute;
@@ -806,10 +826,68 @@ ul {
   top: 50%;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  border: 1.5px dashed rgba(36, 60, 53, 0.28);
+  border: 1.5px dashed rgba(36, 60, 53, 0.36);
   box-shadow: inset 0 0 0 40px rgba(36, 60, 53, 0.035), 0 0 0 56px rgba(36, 60, 53, 0.04);
   pointer-events: none;
   z-index: 0;
+  animation: hero-orbit-spin 28s linear infinite;
+  will-change: transform;
+}
+
+.hero-orbit-system {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-orbit-dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  border-radius: 50%;
+  animation: hero-planet-orbit var(--orbit-duration, 20s) linear infinite;
+  will-change: transform;
+}
+
+.hero-orbit-dot--1 {
+  width: 14px;
+  height: 14px;
+  background: var(--forest);
+  box-shadow: 0 0 0 4px rgba(36, 60, 53, 0.16), 0 0 14px rgba(36, 60, 53, 0.28);
+  --orbit-start: 0deg;
+  --orbit-duration: 18s;
+  --orbit-radius: clamp(242.5px, 21.25vw, 287.5px);
+}
+
+.hero-orbit-dot--2 {
+  width: 11px;
+  height: 11px;
+  background: var(--emerald-live);
+  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.18), 0 0 12px rgba(5, 150, 105, 0.30);
+  --orbit-start: 115deg;
+  --orbit-duration: 24s;
+  --orbit-radius: clamp(242.5px, 21.25vw, 287.5px);
+}
+
+.hero-orbit-dot--3 {
+  width: 16px;
+  height: 16px;
+  background: var(--forest-vivid);
+  box-shadow: 0 0 0 5px rgba(183, 201, 181, 0.55), 0 0 16px rgba(27, 79, 66, 0.28);
+  --orbit-start: 230deg;
+  --orbit-duration: 21s;
+  --orbit-radius: clamp(242.5px, 21.25vw, 287.5px);
+}
+
+.hero-orbit-dot--4 {
+  width: 12px;
+  height: 12px;
+  background: var(--sage-deep);
+  box-shadow: 0 0 0 4px rgba(47, 90, 56, 0.16), 0 0 12px rgba(47, 90, 56, 0.24);
+  --orbit-start: 45deg;
+  --orbit-duration: 30s;
+  --orbit-radius: calc(clamp(242.5px, 21.25vw, 287.5px) + 56px);
 }
 
 .hero-profile-card {
@@ -2275,7 +2353,8 @@ ul {
     order: 6;
   }
 
-  .hero-stage::before {
+  .hero-stage::before,
+  .hero-orbit-system {
     display: none;
   }
 
@@ -2448,7 +2527,8 @@ ul {
     gap: 1.25rem;
   }
 
-  .hero-stage::before {
+  .hero-stage::before,
+  .hero-orbit-system {
     display: none;
   }
 
