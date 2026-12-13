@@ -951,26 +951,38 @@ ul {
   width: 92%;
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
-  border-top: 1px solid var(--border-subtle);
-  padding-top: 0.4rem;
+  align-items: center;
+  gap: 0.24rem;
+  padding-top: 0.15rem;
   text-align: center;
+}
+
+.hero-stage-name,
+.hero-stage-role,
+.hero-stage-status,
+.hero-stage-city {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(4px);
+  border-radius: 8px;
+  max-width: 100%;
 }
 
 .hero-stage-name {
   font-family: var(--font-serif);
-  font-size: 1.32rem;
+  font-size: 1.28rem;
   font-weight: 700;
   color: var(--charcoal-deep);
   line-height: 1.2;
+  padding: 0.22rem 0.85rem;
 }
 
 .hero-stage-role {
   font-family: var(--font-mono);
-  font-size: 0.86rem;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--charcoal);
-  margin-bottom: 0.15rem;
+  padding: 0.18rem 0.65rem;
 }
 
 .hero-stage-status {
@@ -979,16 +991,18 @@ ul {
   justify-content: center;
   gap: 0.4rem;
   font-family: var(--font-mono);
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   color: var(--forest-vivid);
   font-weight: 700;
+  padding: 0.18rem 0.65rem;
 }
 
 .hero-stage-city {
   font-family: var(--font-mono);
-  font-size: 0.84rem;
+  font-size: 0.8rem;
   font-weight: 550;
   color: var(--charcoal);
+  padding: 0.16rem 0.65rem;
 }
 
 .hero-profile-highlights {
@@ -996,8 +1010,7 @@ ul {
   grid-template-columns: repeat(3, 1fr);
   gap: 0.42rem;
   width: 76%;
-  border-top: 1px solid var(--border);
-  padding-top: 0.42rem;
+  padding-top: 0.15rem;
 }
 
 .hero-highlight-item {
