@@ -1000,39 +1000,43 @@ ul {
 .hero-profile-highlights {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 0.4rem;
-  width: 72%;
+  gap: 0.42rem;
+  width: 76%;
   border-top: 1px solid var(--border);
-  padding-top: 0.4rem;
+  padding-top: 0.42rem;
 }
 
 .hero-highlight-item {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   text-align: center;
   background: var(--bg-warm);
   border: 1px solid var(--border-subtle);
-  padding: 0.42rem 0.25rem;
+  padding: 0.4rem 0.3rem;
   border-radius: 8px;
   transition: border-color var(--transition);
 }
 
 .hero-highlight-num {
   font-family: var(--font-mono);
-  font-size: 1.15rem;
+  font-size: clamp(0.88rem, 1.02vw, 1rem);
   font-weight: 750;
+  letter-spacing: -0.01em;
   color: var(--forest);
   line-height: 1.2;
+  white-space: nowrap;
 }
 
 .hero-highlight-label {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: clamp(0.66rem, 0.75vw, 0.72rem);
   color: var(--charcoal);
   font-weight: 600;
   line-height: 1.25;
-  margin-top: 3px;
+  margin-top: 2px;
+  white-space: nowrap;
 }
 
 /* ===========================
@@ -2651,11 +2655,11 @@ ul {
   }
 
   .hero-highlight-num {
-    font-size: 1.05rem;
+    font-size: 0.92rem;
   }
 
   .hero-highlight-label {
-    font-size: 0.7rem;
+    font-size: 0.68rem;
   }
 
   .about-narrative-card,
