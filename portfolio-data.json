@@ -36,56 +36,48 @@
     {
       "num": "01",
       "title": "Software & Backend Systems",
-      "description": "Designing resilient backend architectures, cloud-native services, async job pipelines, and high-throughput databases built for scale.",
+      "description": "Architecting cloud-native backends, distributed APIs, async queues, and scalable databases.",
       "focus": [
         "Python & FastAPI",
-        "Cloud Infrastructure",
-        "Distributed Queues",
+        "Cloud Infra",
         "PostgreSQL & Redis",
-        "Docker & Kubernetes",
-        "Offline-First Sync",
-        "CI/CD & Observability"
+        "Docker & K8s",
+        "Distributed Queues"
       ]
     },
     {
       "num": "02",
       "title": "Product Development",
-      "description": "Identifying the Ideal Customer Profile (ICP), validating problems early, aligning go-to-market (GTM) execution, and ensuring every build delivers real value.",
+      "description": "Defining the ICP, validating problems early, aligning GTM, and shipping real value.",
       "focus": [
         "ICP Identification",
-        "Product Validation",
-        "GTM Alignment",
+        "Validation",
+        "GTM Strategy",
         "Rapid Prototyping",
-        "User Workflows",
-        "Feature Ownership",
         "Value Delivery"
       ]
     },
     {
       "num": "03",
       "title": "Applied AI & Machine Learning",
-      "description": "Building production AI systems—from document Q&A (RAG) and multi-agent pipelines to crop disease detection and remedy engines.",
+      "description": "Shipping production RAG pipelines, multi-agent systems, and applied computer vision.",
       "focus": [
         "LLMs & RAG",
-        "Multi-Agent Pipelines",
-        "Vector Databases",
+        "Multi-Agent Systems",
+        "Vector DBs",
         "Computer Vision",
-        "NLP & Embeddings",
-        "Eval & Guardrails",
-        "Inference Optimization"
+        "Eval & Guardrails"
       ]
     },
     {
       "num": "04",
       "title": "Research & Analysis",
-      "description": "Conducting controlled experiments, cross-lingual evaluations, and XAI interpretability studies backed by reproducible metrics.",
+      "description": "Running controlled benchmarks, cross-lingual evaluations, and explainable AI (XAI) studies.",
       "focus": [
-        "Benchmarking & Eval",
+        "Benchmarking",
         "Explainable AI (XAI)",
         "Multilingual NLP",
         "Experiment Design",
-        "Statistical Analysis",
-        "Dataset Curation",
         "Lab Collaboration"
       ]
     }
