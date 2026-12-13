@@ -895,22 +895,16 @@ ul {
   z-index: 1;
   width: clamp(410px, 36.5vw, 485px);
   height: clamp(410px, 36.5vw, 485px);
-  background: var(--surface);
-  border: 1.5px solid var(--border-dark);
+  background: transparent;
+  border: none;
   padding: clamp(0.85rem, 1.5vw, 1.25rem) clamp(1.5rem, 2.5vw, 2.2rem);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: clamp(0.32rem, 0.65vh, 0.5rem);
-  box-shadow: 0 10px 30px rgba(22, 38, 34, 0.08), 0 0 0 6px rgba(255, 255, 255, 0.72);
-  transition: border-color var(--transition), box-shadow var(--transition);
+  box-shadow: none;
   border-radius: 50%;
-}
-
-.hero-profile-card:hover {
-  border-color: var(--forest);
-  box-shadow: var(--shadow-hover), 0 0 0 6px rgba(255, 255, 255, 0.85);
 }
 
 .hero-stage-frame {
@@ -921,7 +915,7 @@ ul {
   padding: 4px;
   background: var(--surface);
   border: 1.5px solid var(--border);
-  box-shadow: 0 4px 16px rgba(36, 60, 53, 0.08);
+  box-shadow: 0 10px 28px rgba(22, 38, 34, 0.12), 0 0 0 5px rgba(255, 255, 255, 0.8);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1012,8 +1006,9 @@ ul {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: var(--bg-warm);
-  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(4px);
   padding: 0.4rem 0.3rem;
   border-radius: 8px;
   transition: border-color var(--transition);
