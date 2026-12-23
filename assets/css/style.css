@@ -1008,8 +1008,9 @@ ul {
 .hero-profile-highlights {
   --highlight-gap: 0.42rem;
   position: relative;
-  width: 76%;
-  padding-top: 0.15rem;
+  flex-shrink: 0;
+  width: 86%;
+  padding: 0.2rem 0 0.1rem;
   overflow: hidden;
   container-type: inline-size;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
@@ -1064,9 +1065,9 @@ ul {
 
 .hero-highlight-num {
   font-family: var(--font-mono);
-  font-size: clamp(0.84rem, 0.98vw, 0.98rem);
+  font-size: clamp(0.76rem, 0.88vw, 0.92rem);
   font-weight: 750;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
   color: var(--forest);
   line-height: 1.2;
   white-space: nowrap;
@@ -1077,7 +1078,7 @@ ul {
 
 .hero-highlight-label {
   font-family: var(--font-mono);
-  font-size: clamp(0.62rem, 0.7vw, 0.7rem);
+  font-size: clamp(0.6rem, 0.68vw, 0.68rem);
   color: var(--charcoal);
   font-weight: 600;
   line-height: 1.25;
