@@ -812,9 +812,10 @@ ul {
   font-family: var(--font-mono);
   font-size: 0.82rem;
   font-weight: 600;
-  color: var(--forest-deep);
-  background: #ECEFEB;
-  border: 1px solid var(--forest-border);
+  color: #FFFFFF;
+  background: var(--forest);
+  border: 1px solid var(--forest);
+  box-shadow: 0 1px 4px rgba(36, 60, 53, 0.14);
   padding: 0.3rem 0.75rem;
   border-radius: var(--radius-xs);
   white-space: nowrap;
