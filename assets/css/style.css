@@ -2614,8 +2614,14 @@ ul {
     grid-template-columns: 1fr;
   }
 
+  .section-header-split {
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
   .section-header-art {
-    display: none;
+    width: 68px;
+    margin-top: 0.25rem;
   }
 }
 
@@ -2917,5 +2923,9 @@ ul {
 
   .about-tenets-bar {
     grid-template-columns: 1fr;
+  }
+
+  .section-header-art {
+    width: 54px;
   }
 }
