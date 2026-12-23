@@ -1271,7 +1271,7 @@ ul {
 
 .snapshot-key {
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.7rem;
   font-weight: 750;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -1515,8 +1515,8 @@ ul {
 }
 
 .expertise-desc {
-  font-size: 0.9rem;
-  line-height: 1.45;
+  font-size: 0.94rem;
+  line-height: 1.48;
   color: var(--charcoal);
   font-weight: 450;
 }
@@ -1528,7 +1528,7 @@ ul {
 
 .expertise-tags-label {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 750;
   text-transform: uppercase;
   color: var(--forest-vivid);
@@ -1544,7 +1544,7 @@ ul {
 
 .expertise-tag {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
   padding: 0.18rem 0.52rem;
   background: var(--forest-subtle);
@@ -1564,7 +1564,7 @@ ul {
 
 .deliverable-label {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 750;
   color: var(--forest-vivid);
   text-transform: uppercase;
@@ -1572,8 +1572,8 @@ ul {
 }
 
 .deliverable-text {
-  font-size: 0.85rem;
-  line-height: 1.42;
+  font-size: 0.88rem;
+  line-height: 1.45;
   color: var(--charcoal);
   font-weight: 450;
   margin: 0;
@@ -1616,7 +1616,7 @@ ul {
 
 .impact-tag {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 750;
   color: var(--forest-vivid);
   letter-spacing: 0.08em;
@@ -1625,7 +1625,7 @@ ul {
 
 .impact-row-title {
   font-family: var(--font-serif);
-  font-size: 1.35rem;
+  font-size: 1.28rem;
   font-weight: 700;
   color: var(--charcoal-deep);
   line-height: 1.22;
@@ -1646,14 +1646,14 @@ ul {
   display: flex;
   align-items: baseline;
   gap: 0.5rem;
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   line-height: 1.45;
   color: var(--forest);
 }
 
 .deliverable-tag {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 750;
   color: var(--forest-vivid);
   text-transform: uppercase;
@@ -1791,7 +1791,7 @@ ul {
 
 .journey-role {
   font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-size: 1.28rem;
   font-weight: 700;
   color: var(--charcoal-deep);
 }
@@ -1838,7 +1838,7 @@ ul {
 
 .journey-tech-chips span {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--forest-deep);
   background: var(--forest-subtle);
@@ -1890,7 +1890,7 @@ ul {
 
 .trajectory-chips span {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--forest-deep);
   background: var(--forest-subtle);
@@ -1945,7 +1945,7 @@ ul {
 
 .milestone-name {
   font-family: var(--font-serif);
-  font-size: 1.18rem;
+  font-size: 1.28rem;
   font-weight: 700;
   color: var(--charcoal-deep);
   margin-bottom: 0.3rem;
@@ -1997,7 +1997,7 @@ ul {
 
 .contact-scope-pills span {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--forest-deep);
   background: var(--forest-subtle);
