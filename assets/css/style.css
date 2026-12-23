@@ -1068,7 +1068,7 @@ ul {
   gap: var(--highlight-gap);
   padding-right: var(--highlight-gap);
   width: max-content;
-  animation: hero-highlights-ltr 24s linear infinite;
+  animation: hero-highlights-ltr 28s linear infinite;
   will-change: transform;
 }
 
@@ -1171,17 +1171,17 @@ ul {
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  gap: 0.6rem;
+  gap: 0.55rem;
   height: 100%;
   background: var(--bg-warm);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 1rem 1.05rem;
+  padding: 0.95rem 1.05rem;
 }
 
 .about-visual-frame {
   width: 100%;
-  max-width: 155px;
+  max-width: 138px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1231,9 +1231,9 @@ ul {
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 0.42rem;
+  gap: 0.36rem;
   border-top: 1px solid var(--border);
-  padding-top: 0.7rem;
+  padding-top: 0.6rem;
 }
 
 .about-snapshot-item {
