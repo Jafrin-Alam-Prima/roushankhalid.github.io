@@ -107,9 +107,9 @@ body {
   font-family: var(--font-sans);
   background-color: var(--bg-warm);
   background-image:
-    radial-gradient(rgba(36, 60, 53, 0.16) 1.5px, transparent 1.5px),
-    radial-gradient(rgba(36, 60, 53, 0.08) 1px, transparent 1px);
-  background-size: 96px 96px, 24px 24px;
+    radial-gradient(rgba(36, 60, 53, 0.09) 1.25px, transparent 1.25px),
+    radial-gradient(rgba(36, 60, 53, 0.04) 1px, transparent 1px);
+  background-size: 120px 120px, 30px 30px;
   background-position: 0 0, 0 0;
   color: var(--charcoal);
   line-height: 1.62;
