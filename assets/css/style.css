@@ -699,9 +699,9 @@ ul {
 
 .hero-title {
   font-family: var(--font-serif);
-  font-size: clamp(2.1rem, min(3.2vw, 5.6vh), 2.9rem);
+  font-size: clamp(2.25rem, min(3.7vw, 6.2vh), 3.35rem);
   font-weight: 700;
-  line-height: 1.14;
+  line-height: 1.12;
   letter-spacing: -0.02em;
   color: var(--charcoal-deep);
 }
@@ -2645,8 +2645,8 @@ ul {
   }
 
   .hero-title {
-    font-size: clamp(1.62rem, 6.4vw, 2.15rem);
-    line-height: 1.18;
+    font-size: clamp(1.75rem, 6.8vw, 2.35rem);
+    line-height: 1.15;
   }
 
   .hero-intro-p {
@@ -2829,8 +2829,8 @@ ul {
   }
 
   .hero-title {
-    font-size: clamp(1.55rem, 6.2vw, 2rem);
-    line-height: 1.18;
+    font-size: clamp(1.65rem, 6.6vw, 2.15rem);
+    line-height: 1.15;
   }
 
   .hero-actions {
