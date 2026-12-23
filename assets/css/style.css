@@ -1165,8 +1165,8 @@ ul {
 
 .about-narrative-layout {
   display: grid;
-  grid-template-columns: 1.5fr 0.72fr;
-  gap: 1.75rem;
+  grid-template-columns: 1.36fr 0.86fr;
+  gap: 1.35rem;
   align-items: stretch;
 }
 
