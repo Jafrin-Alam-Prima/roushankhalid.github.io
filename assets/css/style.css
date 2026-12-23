@@ -35,7 +35,7 @@
   /* Brand Accents */
   --forest:            #243C35;
   --forest-deep:       #162622;
-  --forest-vivid:      #1B4F42;
+  --forest-vivid:      #115E49;
   --forest-hover:      #192B26;
   --forest-subtle:     rgba(36, 60, 53, 0.06);
   --forest-border:     rgba(36, 60, 53, 0.22);
@@ -50,11 +50,11 @@
   --whatsapp-hover:    #1EBE5D;
 
   /* Typography Colors */
-  --charcoal-deep:     #111312;
-  --charcoal:          #1F2421;
-  --text-secondary:    #3A423C;
-  --text-tertiary:     #2D3530;
-  --text-muted:        #4A544C;
+  --charcoal-deep:     #090B0A;
+  --charcoal:          #141816;
+  --text-secondary:    #222925;
+  --text-tertiary:     #1B211E;
+  --text-muted:        #2C3630;
 
   /* Structural Hairline Borders */
   --border:            #DDE2DA;
