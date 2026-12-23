@@ -2007,6 +2007,7 @@ ul {
   margin-bottom: 0.5rem;
   padding: 0.48rem 0.95rem;
   width: fit-content;
+  max-width: 100%;
   line-height: 1.4;
 }
 
@@ -2347,6 +2348,10 @@ ul {
     grid-template-columns: 200px 1fr minmax(190px, 230px);
     gap: 1.25rem;
   }
+
+  .about-tenets-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* Viewport <= 960px (Tablet Portrait) */
@@ -2354,6 +2359,15 @@ ul {
   .about-narrative-layout {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .about-narrative-body,
+  .about-visual-panel {
+    height: auto;
+  }
+
+  .about-mini-grid {
+    margin-top: 0.25rem;
   }
 
   .about-visual-frame {
