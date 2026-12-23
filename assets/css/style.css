@@ -2636,13 +2636,18 @@ ul {
     align-items: center;
   }
 
+  .hero-focus-strip {
+    padding-top: 0.85rem;
+    gap: 0.5rem;
+  }
+
   .hero-focus-tags {
     gap: 0.4rem;
   }
 
   .hero-focus-tag {
-    font-size: 0.72rem;
-    padding: 0.28rem 0.6rem;
+    font-size: 0.74rem;
+    padding: 0.3rem 0.65rem;
   }
 
   .hero-container {
@@ -2839,11 +2844,21 @@ ul {
   }
 
   .about-narrative-card,
-  .about-pillars-card,
   .expertise-card,
+  .impact-card-block,
   .trajectory-col-card,
   .contact-card-frame {
     padding: 1.25rem;
+  }
+
+  .channel-card {
+    padding: 0.85rem 1rem;
+  }
+
+  .channel-card .btn-sm {
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
   }
 
   .about-tenets-bar {
