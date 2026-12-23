@@ -491,7 +491,6 @@
      SUBTLE GREEN CURSOR GLOW
   =========================== */
   function initCursorGlow() {
-    if (!window.matchMedia('(pointer: fine)').matches) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const root = document.documentElement;
@@ -506,8 +505,7 @@
       root.style.setProperty('--cursor-opacity', '1');
     }
 
-    document.addEventListener('pointermove', (e) => {
-      if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
+    window.addEventListener('mousemove', (e) => {
       clientX = e.clientX;
       clientY = e.clientY;
       if (!rafPending) {
