@@ -135,8 +135,8 @@ body::before {
   transition: opacity 0.25s ease;
   background: radial-gradient(
     460px circle at var(--cursor-x, 50vw) var(--cursor-y, 40vh),
-    rgba(27, 79, 66, 0.11) 0%,
-    rgba(36, 60, 53, 0.05) 42%,
+    rgba(155, 212, 170, 0.22) 0%,
+    rgba(183, 201, 181, 0.10) 42%,
     transparent 74%
   );
 }
