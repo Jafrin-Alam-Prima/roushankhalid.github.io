@@ -1314,13 +1314,14 @@ ul {
 .about-tenet-item {
   font-family: var(--font-mono);
   font-size: 0.76rem;
-  color: var(--forest);
-  font-weight: 700;
+  color: #FFFFFF;
+  font-weight: 600;
   display: flex;
   align-items: center;
   gap: 0.45rem;
-  background: var(--forest-subtle);
-  border: 1px solid var(--forest-border);
+  background: var(--forest);
+  border: 1px solid var(--forest);
+  box-shadow: 0 1px 4px rgba(36, 60, 53, 0.14);
   padding: 0.45rem 0.75rem;
   border-radius: var(--radius-xs);
   white-space: nowrap;
@@ -1329,7 +1330,7 @@ ul {
 
 .about-tenet-item::before {
   content: '▸';
-  color: var(--forest-vivid);
+  color: var(--sage);
 }
 
 .about-pillars-card {
