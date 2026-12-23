@@ -1985,7 +1985,7 @@ ul {
 .contact-cta-block {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 0.65rem;
 }
 
@@ -2000,6 +2000,10 @@ ul {
 
 .contact-cta-block .contact-quote-badge {
   margin-bottom: 0;
+}
+
+.contact-cta-block .contact-response-status {
+  width: 100%;
 }
 
 .contact-scope-pills {
@@ -2079,16 +2083,17 @@ ul {
 .contact-channels-matrix {
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
+  gap: 0.65rem;
   width: 100%;
-  margin-top: 0.15rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
 }
 
 .channel-card {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.62rem 0.95rem;
+  padding: 0.75rem 1rem;
   background: var(--bg-warm);
   border: 1px solid var(--border);
   transition: border-color var(--transition), box-shadow var(--transition);
@@ -2125,11 +2130,11 @@ ul {
   background: var(--surface-raised);
   border: 1px solid var(--border);
   border-radius: var(--radius-xs);
-  padding: 1.35rem 1.5rem;
+  padding: 1.25rem 1.4rem;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 0.75rem;
+  justify-content: flex-start;
+  gap: 0.65rem;
   height: 100%;
 }
 
@@ -2139,7 +2144,7 @@ ul {
 
 .contact-form-card textarea.form-control {
   flex: 1;
-  min-height: 105px;
+  min-height: 82px;
   resize: vertical;
 }
 
@@ -2211,11 +2216,16 @@ ul {
 
 @media (max-width: 640px) {
   .contact-form-card {
-    padding: 1.25rem;
+    padding: 1.15rem;
+    gap: 0.75rem;
   }
 
   .form-row-split {
     grid-template-columns: 1fr;
+  }
+
+  .contact-form-card .btn {
+    min-height: 44px;
   }
 }
 
@@ -2681,8 +2691,13 @@ ul {
 
   .contact-card-frame {
     grid-template-columns: 1fr;
-    gap: 2rem;
-    padding: 1.75rem;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .contact-channels-matrix {
+    margin-top: 0.25rem;
+    padding-top: 0;
   }
 
   .impact-card-block {
@@ -3070,7 +3085,18 @@ ul {
   }
 
   .contact-card-frame {
-    gap: 1.35rem;
+    gap: 1.25rem;
+  }
+
+  .contact-scope-pills span {
+    font-size: 0.7rem;
+    padding: 0.24rem 0.55rem;
+  }
+
+  .contact-response-status {
+    font-size: 0.68rem;
+    padding: 0.38rem 0.65rem;
+    flex-wrap: wrap;
   }
 
   .section-header-split {

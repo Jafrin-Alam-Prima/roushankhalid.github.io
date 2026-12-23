@@ -129,7 +129,7 @@
     rel="stylesheet" />
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=103" />
+  <link rel="stylesheet" href="assets/css/style.css?v=104" />
 </head>
 
 <body>
@@ -961,15 +961,10 @@
               Open to Full-Time Roles &amp; Engineering Collaborations
             </div>
 
-            <div class="contact-scope-pills">
-              <span>Backend, Cloud Infra &amp; R&amp;D</span>
-              <span>Applied AI &amp; Software Systems</span>
-              <span>Research Collaborations</span>
-              <span>Product Strategy &amp; MVPs</span>
-            </div>
-
             <div class="contact-response-status">
-              <span class="nav-live-dot"></span> Available &bull; Typically responds within a few hours (UTC+6)
+              <span class="nav-live-dot"></span>
+              <span id="dhakaTime">Dhaka, BD</span>
+              <span>&bull; UTC+6</span>
             </div>
 
             <div class="contact-channels-matrix">
@@ -1022,6 +1017,13 @@
               </p>
             </div>
 
+            <div class="contact-scope-pills">
+              <span>Backend, Cloud Infra &amp; R&amp;D</span>
+              <span>Applied AI &amp; Software Systems</span>
+              <span>Research Collaborations</span>
+              <span>Product Strategy &amp; MVPs</span>
+            </div>
+
             <div class="form-row-split">
               <div class="form-group">
                 <label for="contactName">Your Name</label>
@@ -1047,7 +1049,7 @@
 
             <div class="form-group">
               <label for="contactMessage">Message / Project Details</label>
-              <textarea id="contactMessage" class="form-control" rows="5"
+              <textarea id="contactMessage" class="form-control" rows="3"
                 placeholder="Share an overview of your team, project, or role..." required></textarea>
             </div>
 
@@ -1066,6 +1068,10 @@
             </div>
 
             <div id="formStatus" class="form-status" aria-live="polite"></div>
+
+            <div class="contact-response-status" style="width: 100%; justify-content: center;">
+              <span class="nav-live-dot"></span> Available &bull; Typically responds within a few hours (UTC+6)
+            </div>
           </form>
 
         </div>
