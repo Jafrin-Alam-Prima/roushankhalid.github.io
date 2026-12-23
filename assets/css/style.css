@@ -1258,14 +1258,16 @@ ul {
 
 .about-quote-callout {
   font-family: var(--font-serif);
-  font-size: 1.12rem;
+  font-size: 1.15rem;
   font-style: italic;
-  line-height: 1.6;
-  color: var(--forest);
-  padding: 1rem 1.35rem;
-  background: var(--forest-subtle);
-  border-left: 3px solid var(--forest);
+  font-weight: 700;
+  line-height: 1.55;
+  color: #FFFFFF;
+  padding: 0.95rem 1.35rem;
+  background: var(--forest);
+  border-left: 4px solid var(--sage);
   border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+  box-shadow: 0 2px 8px rgba(36, 60, 53, 0.14);
   margin-top: 0.2rem;
 }
 
