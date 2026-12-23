@@ -941,8 +941,8 @@ ul {
 }
 
 .hero-stage-frame {
-  width: clamp(155px, 20vh, 210px);
-  height: clamp(155px, 20vh, 210px);
+  width: clamp(180px, 23vh, 240px);
+  height: clamp(180px, 23vh, 240px);
   margin: 0 auto;
   border-radius: 50%;
   padding: 4px;
@@ -1003,20 +1003,20 @@ ul {
 
 .hero-stage-name {
   font-family: var(--font-serif);
-  font-size: 1.28rem;
+  font-size: 1.52rem;
   font-weight: 700;
   color: var(--charcoal-deep);
   line-height: 1.2;
-  padding: 0.22rem 0.85rem;
+  padding: 0.26rem 1rem;
 }
 
 .hero-stage-role {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.92rem;
   font-weight: 600;
-  line-height: 1.45;
+  line-height: 1.4;
   color: var(--charcoal);
-  padding: 0.18rem 0.65rem;
+  padding: 0.22rem 0.8rem;
   max-width: 100%;
   overflow-wrap: break-word;
 }
@@ -2725,8 +2725,8 @@ ul {
   }
 
   .hero-stage-frame {
-    width: 140px;
-    height: 140px;
+    width: 162px;
+    height: 162px;
     box-shadow: 0 8px 24px rgba(22, 38, 34, 0.1), 0 0 0 4px rgba(255, 255, 255, 0.75);
   }
 
@@ -2844,12 +2844,12 @@ ul {
   }
 
   .hero-stage-frame {
-    width: 136px;
-    height: 136px;
+    width: 152px;
+    height: 152px;
   }
 
   .hero-stage-role {
-    font-size: 0.74rem;
+    font-size: 0.86rem;
   }
 
   .hero-stage-status {
