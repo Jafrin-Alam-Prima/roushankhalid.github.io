@@ -2563,6 +2563,11 @@ ul {
     gap: 1.5rem;
   }
 
+  .journey-timeline,
+  .milestones-stack {
+    justify-content: flex-start;
+  }
+
   .contact-card-frame {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -2784,6 +2789,10 @@ ul {
   .contact-action-group {
     flex-direction: column;
     width: 100%;
+  }
+
+  .contact-headline {
+    font-size: clamp(1.55rem, 5.8vw, 2.1rem);
   }
 
   .contact-action-group .btn {
