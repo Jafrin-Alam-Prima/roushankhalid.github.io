@@ -1006,14 +1006,49 @@ ul {
 }
 
 .hero-profile-highlights {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.42rem;
+  --highlight-gap: 0.42rem;
+  position: relative;
   width: 76%;
   padding-top: 0.15rem;
+  overflow: hidden;
+  container-type: inline-size;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+}
+
+@keyframes hero-highlights-ltr {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.hero-highlights-track {
+  display: flex;
+  align-items: stretch;
+  gap: var(--highlight-gap);
+  padding-right: var(--highlight-gap);
+  width: max-content;
+  animation: hero-highlights-ltr 24s linear infinite;
+  will-change: transform;
+}
+
+.hero-profile-highlights:hover .hero-highlights-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-highlights-track {
+    animation: none;
+  }
 }
 
 .hero-highlight-item {
+  flex: 0 0 calc((100cqw - 2 * var(--highlight-gap)) / 3);
+  min-width: 0;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1022,29 +1057,35 @@ ul {
   background: rgba(255, 255, 255, 0.8);
   border: 1px solid var(--border);
   backdrop-filter: blur(4px);
-  padding: 0.4rem 0.3rem;
+  padding: 0.4rem 0.2rem;
   border-radius: 8px;
   transition: border-color var(--transition);
 }
 
 .hero-highlight-num {
   font-family: var(--font-mono);
-  font-size: clamp(0.88rem, 1.02vw, 1rem);
+  font-size: clamp(0.84rem, 0.98vw, 0.98rem);
   font-weight: 750;
   letter-spacing: -0.01em;
   color: var(--forest);
   line-height: 1.2;
   white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .hero-highlight-label {
   font-family: var(--font-mono);
-  font-size: clamp(0.66rem, 0.75vw, 0.72rem);
+  font-size: clamp(0.62rem, 0.7vw, 0.7rem);
   color: var(--charcoal);
   font-weight: 600;
   line-height: 1.25;
   margin-top: 2px;
   white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* ===========================
