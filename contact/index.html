@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Contact &amp; Engagements | Sk. Roushan Khalid</title>
+  <title>Contact | Sk. Roushan Khalid | AI &amp; Software Engineer</title>
   
-  <meta name="description" content="Connect with Sk. Roushan Khalid, Software Engineer, Product Engineer, and AI/ML Engineer based in Dhaka, Bangladesh." />
+  <meta name="description" content="Connect with Sk. Roushan Khalid, AI &amp; Software Engineer based in Dhaka, Bangladesh working across applied AI/ML, full-stack systems, cloud infrastructure, and product development." />
   <meta name="author" content="Sk. Roushan Khalid" />
 
-  <meta property="og:title" content="Contact Sk. Roushan Khalid | Software, Product &amp; AI/ML Engineer" />
-  <meta property="og:description" content="Open to Software, Product &amp; AI/ML Engineer roles, backend development, and project collaborations." />
+  <meta property="og:title" content="Contact Sk. Roushan Khalid | AI &amp; Software Engineer" />
+  <meta property="og:description" content="Open to AI &amp; Software Engineering roles, backend &amp; cloud systems, and applied AI/ML collaborations." />
   <meta property="og:image" content="../assets/images/pro.jpg" />
 
   <!-- Multi-Resolution Favicons & Manifest -->
+  <link rel="manifest" href="../site.webmanifest" />
   <link rel="icon" type="image/x-icon" href="../favicon.ico" />
   <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
@@ -21,25 +22,26 @@
   <!-- Google Fonts: DM Serif Display + Inter + IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=102" />
 
   <style>
     .contact-page-layout {
       min-height: calc(100vh - var(--nav-height) - 80px);
-      padding: 3rem 0 4rem;
+      padding: 2.5rem 0 3.5rem;
     }
 
     .contact-form-card {
-      background: var(--surface);
+      background: var(--surface-raised);
       border: 1px solid var(--border);
-      padding: 2rem;
+      border-radius: var(--radius-xs);
+      padding: 1.75rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 1.15rem;
+      gap: 1.05rem;
       height: 100%;
     }
 
@@ -60,26 +62,38 @@
 
     .form-control {
       width: 100%;
-      background: var(--bg-warm);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
+      border-radius: var(--radius-xs);
       padding: 0.65rem 0.85rem;
       font-family: var(--font-sans);
       font-size: 0.92rem;
+      font-weight: 450;
       color: var(--charcoal);
-      transition: border-color var(--transition);
+      transition: border-color var(--transition), box-shadow var(--transition), background var(--transition);
       outline: none;
     }
 
     .form-control:focus {
       border-color: var(--forest);
       background: #FFFFFF;
+      box-shadow: 0 0 0 3px var(--forest-subtle);
     }
 
     .form-row-split {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 0.85rem;
+    }
+
+    @media (max-width: 768px) {
+      .contact-page-layout {
+        padding: 1.5rem 0 2.5rem;
+      }
+
+      .contact-form-card {
+        padding: 1.25rem;
+      }
     }
 
     @media (max-width: 640px) {
@@ -115,20 +129,20 @@
         
         <ul class="nav-links" id="navLinks" role="menubar">
           <li role="none"><a href="/#about" class="nav-link" role="menuitem">About</a></li>
+          <li role="none"><a href="/#trajectory" class="nav-link" role="menuitem">Trajectory</a></li>
           <li role="none"><a href="/#expertise" class="nav-link" role="menuitem">Expertise</a></li>
           <li role="none"><a href="/#impact" class="nav-link" role="menuitem">Impact</a></li>
-          <li role="none"><a href="/#trajectory" class="nav-link" role="menuitem">Trajectory</a></li>
           <li role="none"><a href="/contact" class="nav-link active" role="menuitem">Contact</a></li>
         </ul>
 
         <div class="nav-actions">
-          <div class="nav-live-time" title="Current Time in Dhaka, Bangladesh (UTC+6)">
-            <span class="nav-live-dot"></span>
-            <span id="dhakaTime">Dhaka, BD (UTC+6)</span>
-          </div>
-          <a href="#contactForm" class="nav-cta-btn" title="Send a direct message">
-            <span>Direct Message</span>
-            <span style="font-family: var(--font-mono);">→</span>
+          <a href="https://wa.me/8801760535087?text=Hi%20Khalid%2C%20hope%20you%27re%20doing%20well!%20I%27d%20love%20to%20connect%20and%20discuss%20collaborating%20on%20something%20meaningful."
+            target="_blank" rel="noopener noreferrer" class="nav-cta-btn" title="Chat on WhatsApp">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+            </svg>
+            <span>Let's Talk</span>
           </a>
           <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
             <span class="bar bar-1"></span>
@@ -145,133 +159,152 @@
   <main id="mainContent" class="contact-page-layout">
     <div class="container-content">
       
-      <div class="contact-card-frame" style="margin-bottom: 2rem;">
+      <div class="contact-card-frame" style="margin-bottom: 1.5rem;">
         
-        <!-- Left: Direct Channels & Information -->
-        <div>
+        <!-- Left Column: WhatsApp Dialogue CTA (Matches Home #contact) -->
+        <div class="contact-cta-block">
           <span class="section-tag">Get in Touch</span>
-          <h1 class="contact-headline">Have a project in mind, or hiring for your team?</h1>
+          <h1 class="contact-headline">Have a project in mind, or<br />hiring for your team?</h1>
           
           <p class="contact-subtext">
-            I am always open to discussing software engineering, product development, backend systems, and applied AI/ML projects. WhatsApp is the fastest way to reach me.
+            I am always open to talking about software engineering, product engineering, AI/ML projects, and new
+            opportunities.
           </p>
 
           <div class="contact-quote-badge">
             Open to Full-Time Roles &amp; Engineering Collaborations
           </div>
 
-          <div class="contact-channels-matrix">
-            
-            <!-- WhatsApp Highlighted Channel -->
-            <div class="channel-card highlight-wa">
-              <div>
-                <div class="channel-meta" style="color: var(--forest); font-weight: 700;">WhatsApp &bull; Preferred</div>
-                <div class="channel-val">+880 1760 535087</div>
-              </div>
-              <a href="https://wa.me/8801760535087?text=Hi%20Khalid%2C%20hope%20you%27re%20doing%20well!%20I%27d%20love%20to%20connect%20and%20discuss%20collaborating%20on%20something%20meaningful." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Chat on WhatsApp">
-                Open Chat
-              </a>
-            </div>
+          <div class="contact-scope-pills">
+            <span>Backend, Cloud Infra &amp; R&amp;D</span>
+            <span>Applied AI &amp; Software Systems</span>
+            <span>Research Collaborations</span>
+            <span>Product Strategy &amp; MVPs</span>
+          </div>
 
-            <!-- Email -->
-            <div class="channel-card">
-              <div>
-                <div class="channel-meta">Direct Email</div>
-                <div class="channel-val">skroushankhalid.17@gmail.com</div>
-              </div>
-              <button type="button" class="btn btn-secondary btn-sm contact-copy-btn" data-copy="skroushankhalid.17@gmail.com" title="Copy email address">
-                Copy
-              </button>
-            </div>
-
-            <!-- Direct Phone -->
-            <div class="channel-card">
-              <div>
-                <div class="channel-meta">Direct Phone Call</div>
-                <div class="channel-val">+880 1760 535087</div>
-              </div>
-              <button type="button" class="btn btn-secondary btn-sm contact-copy-btn" data-copy="+8801760535087" title="Copy phone number">
-                Copy
-              </button>
-            </div>
-
-            <!-- LinkedIn -->
-            <div class="channel-card">
-              <div>
-                <div class="channel-meta">Professional Profile</div>
-                <div class="channel-val">LinkedIn Profile</div>
-              </div>
-              <a href="https://linkedin.com/in/sk-roushan-khalid" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                Connect ↗
-              </a>
-            </div>
-
-            <!-- GitHub -->
-            <div class="channel-card">
-              <div>
-                <div class="channel-meta">Code Repositories</div>
-                <div class="channel-val">github.com/RoushanKhalid</div>
-              </div>
-              <a href="https://github.com/RoushanKhalid" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                Explore ↗
-              </a>
-            </div>
-
+          <div class="contact-response-status">
+            <span class="nav-live-dot"></span> Available &bull; Typically responds within a few hours (UTC+6)
           </div>
         </div>
 
-        <!-- Right: Message Form -->
-        <div>
-          <form id="contactForm" class="contact-form-card" autocomplete="off">
-            <div style="font-family: var(--font-serif); font-size: 1.35rem; color: var(--forest); margin-bottom: 0.15rem;">
-              Send a Direct Message
+        <!-- Right Column: Channels Matrix -->
+        <div class="contact-channels-matrix">
+          
+          <!-- WhatsApp Row (Highlighted) -->
+          <div class="channel-card highlight-wa">
+            <div>
+              <div class="channel-meta" style="color: var(--forest); font-weight: 700;">WhatsApp &bull; Preferred</div>
+              <div class="channel-val">+880 1760 535087</div>
             </div>
-            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0.5rem;">
-              Share details about the role, project scope, or how we can collaborate.
-            </p>
+            <a href="https://wa.me/8801760535087?text=Hi%20Khalid%2C%20hope%20you%27re%20doing%20well!%20I%27d%20love%20to%20connect%20and%20discuss%20collaborating%20on%20something%20meaningful." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Chat on WhatsApp">
+              Open Chat
+            </a>
+          </div>
 
-            <div class="form-row-split">
-              <div class="form-group">
-                <label for="contactName">Your Name</label>
-                <input type="text" id="contactName" class="form-control" placeholder="Alex / Sam" required />
-              </div>
-              <div class="form-group">
-                <label for="contactEmail">Your Email</label>
-                <input type="email" id="contactEmail" class="form-control" placeholder="alex@company.com" required />
-              </div>
+          <!-- Email Row -->
+          <div class="channel-card">
+            <div>
+              <div class="channel-meta">Direct Email</div>
+              <div class="channel-val">skroushankhalid.17@gmail.com</div>
             </div>
-
-            <div class="form-group">
-              <label for="contactSubject">Topic</label>
-              <select id="contactSubject" class="form-control" required>
-                <option value="" disabled selected>Select a topic...</option>
-                <option value="Software / Product Engineering Role">Software / Product Engineering Role</option>
-                <option value="Backend & API Development">Backend &amp; API Development</option>
-                <option value="Applied AI / ML Engineering">Applied AI / ML Engineering</option>
-                <option value="Research Collaboration">Research Collaboration</option>
-                <option value="Other Inquiries">Other Inquiries</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="contactMessage">Message / Project Details</label>
-              <textarea id="contactMessage" class="form-control" rows="5" placeholder="Share an overview of your team, project, or role..." required></textarea>
-            </div>
-
-            <button type="submit" id="submitBtn" class="btn btn-primary" style="justify-content: center; width: 100%;">
-              <span>Send Message</span>
-              <span style="font-family: var(--font-mono);">→</span>
+            <button type="button" class="btn btn-secondary btn-sm contact-copy-btn" data-copy="skroushankhalid.17@gmail.com" title="Copy email address">
+              Copy
             </button>
+          </div>
 
-            <div id="formStatus" class="form-status" aria-live="polite"></div>
-
-            <div class="contact-response-status" style="width: 100%; justify-content: center;">
-              <span class="nav-live-dot"></span> Typically responds within a few hours (Dhaka &bull; UTC+6)
+          <!-- Phone Row -->
+          <div class="channel-card">
+            <div>
+              <div class="channel-meta">Direct Phone Call</div>
+              <div class="channel-val">+880 1760 535087</div>
             </div>
-          </form>
+            <button type="button" class="btn btn-secondary btn-sm contact-copy-btn" data-copy="+8801760535087" title="Copy phone number">
+              Copy
+            </button>
+          </div>
+
+          <!-- LinkedIn Row -->
+          <div class="channel-card">
+            <div>
+              <div class="channel-meta">Professional Network</div>
+              <div class="channel-val">LinkedIn Profile</div>
+            </div>
+            <a href="https://linkedin.com/in/sk-roushan-khalid" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              Connect ↗
+            </a>
+          </div>
+
+          <!-- GitHub Row -->
+          <div class="channel-card">
+            <div>
+              <div class="channel-meta">Code Repositories</div>
+              <div class="channel-val">github.com/RoushanKhalid</div>
+            </div>
+            <a href="https://github.com/RoushanKhalid" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              Explore ↗
+            </a>
+          </div>
+
         </div>
 
       </div>
+
+      <!-- Direct Message Form -->
+      <form id="contactForm" class="contact-form-card" autocomplete="off">
+        <div>
+          <div style="font-family: var(--font-serif); font-size: 1.35rem; color: var(--charcoal-deep); margin-bottom: 0.2rem;">
+            Send a Direct Message
+          </div>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.55;">
+            Share details about the role, project scope, or how we can collaborate.
+          </p>
+        </div>
+
+        <div class="form-row-split">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" class="form-control" placeholder="Alex / Sam" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Your Email</label>
+            <input type="email" id="contactEmail" class="form-control" placeholder="alex@company.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contactSubject">Topic</label>
+          <select id="contactSubject" class="form-control" required>
+            <option value="" disabled selected>Select a topic...</option>
+            <option value="Software / Product Engineering Role">Software / Product Engineering Role</option>
+            <option value="Backend & API Development">Backend &amp; API Development</option>
+            <option value="Applied AI / ML Engineering">Applied AI / ML Engineering</option>
+            <option value="Research Collaboration">Research Collaboration</option>
+            <option value="Other Inquiries">Other Inquiries</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage">Message / Project Details</label>
+          <textarea id="contactMessage" class="form-control" rows="5" placeholder="Share an overview of your team, project, or role..." required></textarea>
+        </div>
+
+        <div class="form-row-split">
+          <button type="submit" id="submitBtn" class="btn btn-primary" style="justify-content: center; width: 100%;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            <span>Send on WhatsApp</span>
+          </button>
+          <button type="button" id="sendEmailBtn" class="btn btn-secondary" style="justify-content: center; width: 100%;">
+            <span>Send via Email</span>
+            <span style="font-family: var(--font-mono);">→</span>
+          </button>
+        </div>
+
+        <div id="formStatus" class="form-status" aria-live="polite"></div>
+
+        <div class="contact-response-status" style="width: 100%; justify-content: center;">
+          <span class="nav-live-dot"></span> Available &bull; Typically responds within a few hours (UTC+6)
+        </div>
+      </form>
 
     </div>
   </main>
@@ -294,55 +327,72 @@
   <!-- FLOATING WHATSAPP CTA -->
   <a href="https://wa.me/8801760535087?text=Hi%20Khalid%2C%20hope%20you%27re%20doing%20well!%20I%27d%20love%20to%20connect%20and%20discuss%20collaborating%20on%20something%20meaningful." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat on WhatsApp" title="Chat with Khalid on WhatsApp">
     <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-    <span>Let's Talk</span>
+    <span>Let's Talk on WhatsApp</span>
   </a>
 
   <!-- TOAST CONTAINER -->
   <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
 
+  <!-- BACK TO TOP -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
   <!-- SCRIPTS -->
-  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/script.js?v=11"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const form = document.getElementById('contactForm');
       const statusEl = document.getElementById('formStatus');
-      const submitBtn = document.getElementById('submitBtn');
+      const emailBtn = document.getElementById('sendEmailBtn');
+
+      function getValidatedPayload() {
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const subject = document.getElementById('contactSubject').value;
+        const message = document.getElementById('contactMessage').value.trim();
+
+        if (!form.reportValidity()) {
+          statusEl.innerHTML = '<span style="color:#B3261E;">Please fill out all required fields.</span>';
+          return null;
+        }
+        return { name, email, subject: subject || 'Portfolio Inquiry', message };
+      }
+
+      function buildMessageBody({ name, email, subject, message }) {
+        return `Hi Khalid,\n\nName: ${name}\nEmail: ${email}\nTopic: ${subject}\n\n${message}`;
+      }
 
       if (form) {
-        form.addEventListener('submit', async (e) => {
+        form.addEventListener('submit', (e) => {
           e.preventDefault();
-          const name = document.getElementById('contactName').value.trim();
-          const email = document.getElementById('contactEmail').value.trim();
-          const subject = document.getElementById('contactSubject').value;
-          const message = document.getElementById('contactMessage').value.trim();
+          const data = getValidatedPayload();
+          if (!data) return;
 
-          if (!name || !email || !message) {
-            statusEl.innerHTML = '<span style="color:#B3261E;">Please fill out all required fields.</span>';
-            return;
-          }
+          const waUrl = `https://wa.me/8801760535087?text=${encodeURIComponent(buildMessageBody(data))}`;
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
 
-          submitBtn.disabled = true;
-          statusEl.innerHTML = '<span style="color:var(--forest);">Sending message...</span>';
+          fetch('/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ ...data, date: new Date().toISOString() })
+          }).catch(() => {});
 
-          try {
-            const res = await fetch('/contact', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ name, email, subject, message, date: new Date().toISOString() })
-            });
+          statusEl.innerHTML = `<span style="color:var(--forest); font-weight:600;">Opening WhatsApp... <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--forest); text-decoration:underline;">Click here if it didn't open</a>.</span>`;
+        });
+      }
 
-            if (res.ok) {
-              statusEl.innerHTML = '<span style="color:var(--forest); font-weight:600;">Message delivered successfully. I will get back to you shortly!</span>';
-              form.reset();
-            } else {
-              throw new Error('Server returned non-200');
-            }
-          } catch (err) {
-            const mailto = `mailto:skroushankhalid.17@gmail.com?subject=${encodeURIComponent(subject || 'Portfolio Inquiry')}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
-            statusEl.innerHTML = `<span style="color:var(--text-secondary);">Message queued locally. <a href="${mailto}" style="color:var(--forest); text-decoration:underline;">Click here to send via Email client</a> or reach out on <a href="https://wa.me/8801760535087" target="_blank" style="color:var(--forest); text-decoration:underline;">WhatsApp</a>.</span>`;
-          } finally {
-            submitBtn.disabled = false;
-          }
+      if (emailBtn && form) {
+        emailBtn.addEventListener('click', () => {
+          const data = getValidatedPayload();
+          if (!data) return;
+
+          const mailtoUrl = `mailto:skroushankhalid.17@gmail.com?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(`From: ${data.name} (${data.email})\n\n${data.message}`)}`;
+          window.location.href = mailtoUrl;
+
+          statusEl.innerHTML = `<span style="color:var(--forest); font-weight:600;">Opening your email client... <a href="${mailtoUrl}" style="color:var(--forest); text-decoration:underline;">Click here if it didn't open</a>.</span>`;
         });
       }
     });
