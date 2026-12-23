@@ -1594,7 +1594,7 @@ ul {
   border: 1px solid var(--border);
   padding: 1.25rem 1.75rem;
   display: grid;
-  grid-template-columns: 260px 1fr 250px;
+  grid-template-columns: 280px 1fr;
   align-items: center;
   gap: 1.5rem;
   box-shadow: var(--shadow-card);
@@ -2368,7 +2368,7 @@ ul {
   }
 
   .impact-card-block {
-    grid-template-columns: 220px 1fr 200px;
+    grid-template-columns: 230px 1fr;
     gap: 1.5rem;
     padding: 1.5rem 1.75rem;
   }
