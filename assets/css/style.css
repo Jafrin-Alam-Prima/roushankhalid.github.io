@@ -1012,10 +1012,13 @@ ul {
 
 .hero-stage-role {
   font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 600;
+  line-height: 1.45;
   color: var(--charcoal);
   padding: 0.18rem 0.65rem;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .hero-stage-status {
