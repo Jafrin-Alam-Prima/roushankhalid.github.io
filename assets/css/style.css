@@ -2926,6 +2926,10 @@ ul {
     grid-template-columns: 1fr;
   }
 
+  .section-header-split {
+    gap: 0.75rem;
+  }
+
   .section-header-art {
     width: 54px;
   }
