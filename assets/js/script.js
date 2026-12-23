@@ -548,8 +548,20 @@
       const data = getValidatedPayload();
       if (!data) return;
 
-      const body = `Hi Khalid,\n\nName: ${data.name}\nEmail: ${data.email}\nTopic: ${data.subject}\n\n${data.message}`;
-      const waUrl = `https://wa.me/8801760535087?text=${encodeURIComponent(body)}`;
+      const waBody = [
+        'Hi Khalid,',
+        '',
+        `I'm reaching out from your portfolio regarding *${data.subject}*.`,
+        '',
+        '*Message:*',
+        data.message,
+        '',
+        '*Contact Details:*',
+        `• Name: ${data.name}`,
+        `• Email: ${data.email}`
+      ].join('\n');
+
+      const waUrl = `https://wa.me/8801760535087?text=${encodeURIComponent(waBody)}`;
       window.open(waUrl, '_blank', 'noopener,noreferrer');
 
       fetch('/contact', {
@@ -568,7 +580,21 @@
         const data = getValidatedPayload();
         if (!data) return;
 
-        const mailtoUrl = `mailto:skroushankhalid.17@gmail.com?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(`From: ${data.name} (${data.email})\n\n${data.message}`)}`;
+        const emailSubject = `[Portfolio] ${data.subject} — ${data.name}`;
+        const emailBody = [
+          'Hi Khalid,',
+          '',
+          `I am reaching out via your portfolio regarding: ${data.subject}.`,
+          '',
+          'Message:',
+          data.message,
+          '',
+          'Best regards,',
+          data.name,
+          `Email: ${data.email}`
+        ].join('\n');
+
+        const mailtoUrl = `mailto:skroushankhalid.17@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
         window.location.href = mailtoUrl;
 
         if (statusEl) {
