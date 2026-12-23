@@ -606,6 +606,7 @@ ul {
 
 .hero-content {
   position: relative;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   gap: clamp(0.65rem, 1.3vh, 1.05rem);
@@ -765,6 +766,8 @@ ul {
 
 /* Full-Width Focus Bar Anchoring Bottom of Viewport */
 .hero-focus-strip {
+  position: relative;
+  z-index: 3;
   width: 100%;
   padding-top: clamp(0.65rem, 1.2vh, 0.9rem);
   border-top: 1px solid var(--border);
@@ -810,7 +813,7 @@ ul {
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--forest-deep);
-  background: var(--forest-subtle);
+  background: #ECEFEB;
   border: 1px solid var(--forest-border);
   padding: 0.3rem 0.75rem;
   border-radius: var(--radius-xs);
@@ -823,6 +826,7 @@ ul {
   justify-content: center;
   width: 100%;
   position: relative;
+  z-index: 1;
 }
 
 @keyframes hero-orbit-spin {
