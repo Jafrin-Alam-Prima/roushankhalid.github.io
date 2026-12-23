@@ -266,6 +266,21 @@ ul {
   margin-bottom: var(--header-margin-b);
 }
 
+.section-header-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.section-header-art {
+  width: 108px;
+  height: auto;
+  flex-shrink: 0;
+  opacity: 0.92;
+  filter: drop-shadow(0 6px 14px rgba(22, 38, 34, 0.08));
+}
+
 .section-tag {
   display: inline-block;
   font-family: var(--font-mono);
@@ -2597,6 +2612,10 @@ ul {
 
   .about-mini-grid {
     grid-template-columns: 1fr;
+  }
+
+  .section-header-art {
+    display: none;
   }
 }
 
