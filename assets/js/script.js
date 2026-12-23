@@ -520,6 +520,65 @@
   }
 
   /* ===========================
+     DIRECT CONTACT FORM (WHATSAPP DEFAULT + EMAIL)
+  =========================== */
+  function initContactForm() {
+    const form = document.getElementById('contactForm');
+    const statusEl = document.getElementById('formStatus');
+    const emailBtn = document.getElementById('sendEmailBtn');
+    if (!form) return;
+
+    function getValidatedPayload() {
+      const name = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const subject = document.getElementById('contactSubject').value;
+      const message = document.getElementById('contactMessage').value.trim();
+
+      if (!form.reportValidity() || !name || !email || !message) {
+        if (statusEl) {
+          statusEl.innerHTML = '<span style="color:#B3261E;">Please fill out all required fields.</span>';
+        }
+        return null;
+      }
+      return { name, email, subject: subject || 'Portfolio Inquiry', message };
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = getValidatedPayload();
+      if (!data) return;
+
+      const body = `Hi Khalid,\n\nName: ${data.name}\nEmail: ${data.email}\nTopic: ${data.subject}\n\n${data.message}`;
+      const waUrl = `https://wa.me/8801760535087?text=${encodeURIComponent(body)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+      fetch('/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...data, date: new Date().toISOString() })
+      }).catch(() => {});
+
+      if (statusEl) {
+        statusEl.innerHTML = `<span style="color:var(--forest); font-weight:600;">Opening WhatsApp... <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--forest); text-decoration:underline;">Click here if it didn't open</a>.</span>`;
+      }
+    });
+
+    if (emailBtn) {
+      emailBtn.addEventListener('click', () => {
+        const data = getValidatedPayload();
+        if (!data) return;
+
+        const mailtoUrl = `mailto:skroushankhalid.17@gmail.com?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(`From: ${data.name} (${data.email})\n\n${data.message}`)}`;
+        window.location.href = mailtoUrl;
+
+        if (statusEl) {
+          statusEl.innerHTML = `<span style="color:var(--forest); font-weight:600;">Opening your email client... <a href="${mailtoUrl}" style="color:var(--forest); text-decoration:underline;">Click here if it didn't open</a>.</span>`;
+        }
+      });
+    }
+  }
+
+  /* ===========================
      INITIALIZE ON DOM READY
   =========================== */
   function init() {
@@ -533,6 +592,7 @@
     initHeroParticles();
     initRandomGlobe();
     initCursorGlow();
+    initContactForm();
   }
 
   if (document.readyState === 'loading') {
