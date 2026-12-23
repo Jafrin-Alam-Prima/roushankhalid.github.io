@@ -696,7 +696,7 @@ ul {
   background: var(--forest-subtle);
   border: 1px solid var(--forest-border);
   padding: 0.34rem 0.9rem;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-xs);
   width: fit-content;
   max-width: 100%;
 }
