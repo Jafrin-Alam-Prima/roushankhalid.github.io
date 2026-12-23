@@ -166,6 +166,8 @@ strong, b {
 a {
   color: inherit;
   text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   transition: color var(--transition), border-color var(--transition);
 }
 
@@ -455,13 +457,15 @@ ul {
   flex-direction: column;
   justify-content: center;
   gap: 5px;
-  width: 38px;
-  height: 38px;
-  padding: 7px;
+  width: 42px;
+  height: 42px;
+  padding: 8px;
   border-radius: var(--radius-sm);
   background: var(--surface);
   border: 1px solid var(--border);
   cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .nav-toggle .bar {
@@ -2358,11 +2362,13 @@ ul {
     top: var(--nav-height);
     left: 0;
     width: 100%;
+    max-height: calc(100dvh - var(--nav-height));
+    overflow-y: auto;
     background: var(--bg-warm);
     border-bottom: 1px solid var(--border);
     flex-direction: column;
-    padding: 1.25rem 1.75rem;
-    gap: 0.85rem;
+    padding: 1rem 1.5rem 1.5rem;
+    gap: 0.35rem;
     transform: translateY(-120%);
     opacity: 0;
     pointer-events: none;
@@ -2380,7 +2386,10 @@ ul {
   .nav-links .nav-link {
     width: 100%;
     font-size: 1rem;
-    padding: 0.5rem 0;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 0.55rem 0;
     border-bottom: 1px solid var(--border-subtle);
   }
 
@@ -2608,12 +2617,24 @@ ul {
   }
 
   .hero-intro-p {
-    font-size: 1.05rem;
+    font-size: 0.96rem;
+    line-height: 1.58;
   }
 
   .hero-social-row {
-    gap: 0.45rem 0.6rem;
-    font-size: 0.82rem;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.84rem;
+    min-height: 36px;
+    align-items: center;
+  }
+
+  .hero-focus-tags {
+    gap: 0.4rem;
+  }
+
+  .hero-focus-tag {
+    font-size: 0.72rem;
+    padding: 0.28rem 0.6rem;
   }
 
   .hero-container {
@@ -2725,8 +2746,15 @@ ul {
   }
 
   .back-to-top {
-    left: 1rem;
-    bottom: 1rem;
+    left: auto;
+    right: 1rem;
+    bottom: calc(1rem + env(safe-area-inset-bottom));
+    width: 42px;
+    height: 42px;
+  }
+
+  .footer {
+    padding-bottom: calc(1.75rem + env(safe-area-inset-bottom));
   }
 
   .footer-inner {
@@ -2765,6 +2793,16 @@ ul {
   .hero-title {
     font-size: clamp(1.55rem, 6.2vw, 2rem);
     line-height: 1.18;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    min-height: 44px;
   }
 
   .hero-stage-frame {
