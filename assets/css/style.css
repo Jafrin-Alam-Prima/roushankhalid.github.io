@@ -1231,16 +1231,24 @@ ul {
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 0.36rem;
+  gap: 0.42rem;
   border-top: 1px solid var(--border);
-  padding-top: 0.6rem;
+  padding-top: 0.65rem;
 }
 
 .about-snapshot-item {
   display: flex;
   flex-direction: column;
-  gap: 0.1rem;
+  gap: 0.14rem;
   text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  padding: 0.48rem 0.7rem;
+}
+
+.about-snapshot-item:first-child {
+  border-left: 3px solid var(--forest);
 }
 
 .snapshot-key {
