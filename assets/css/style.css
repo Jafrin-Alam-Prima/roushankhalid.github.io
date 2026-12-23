@@ -2668,7 +2668,8 @@ ul {
   }
 
   .hero-particles {
-    display: none;
+    display: block;
+    opacity: 0.75;
   }
 
   .hero-content-globe {
@@ -2725,12 +2726,27 @@ ul {
   }
 
   .hero-stage {
-    padding: 0;
+    padding: 1.25rem 0;
   }
 
-  .hero-stage::before,
+  .hero-stage::before {
+    display: block;
+    width: min(310px, 82vw);
+    height: min(310px, 82vw);
+  }
+
   .hero-orbit-system {
-    display: none;
+    display: block;
+  }
+
+  .hero-orbit-dot--1,
+  .hero-orbit-dot--2,
+  .hero-orbit-dot--3 {
+    --orbit-radius: calc(min(310px, 82vw) * 0.5);
+  }
+
+  .hero-orbit-dot--4 {
+    --orbit-radius: calc(min(310px, 82vw) * 0.5 + 16px);
   }
 
   .hero-profile-card {
