@@ -278,9 +278,7 @@ ul {
   height: auto;
   flex-shrink: 0;
   opacity: 0.92;
-  mix-blend-mode: multiply;
-  border-radius: var(--radius-xs);
-  filter: drop-shadow(0 6px 14px rgba(22, 38, 34, 0.06));
+  filter: drop-shadow(0 6px 14px rgba(22, 38, 34, 0.08));
 }
 
 .section-tag {
