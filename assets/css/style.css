@@ -597,6 +597,8 @@ ul {
 }
 
 .hero-layout {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1.3fr 0.82fr;
   gap: clamp(1.5rem, 3vw, 2.5rem);
@@ -767,7 +769,7 @@ ul {
 /* Full-Width Focus Bar Anchoring Bottom of Viewport */
 .hero-focus-strip {
   position: relative;
-  z-index: 3;
+  z-index: 5;
   width: 100%;
   padding-top: clamp(0.65rem, 1.2vh, 0.9rem);
   border-top: 1px solid var(--border);
@@ -2240,7 +2242,8 @@ ul {
 }
 
 .hero-focus-tag:hover {
-  border-color: var(--forest);
+  background: var(--forest-hover);
+  border-color: var(--forest-hover);
   transform: translateY(-1px);
 }
 
