@@ -1,0 +1,46 @@
+# Sk. Roushan Khalid — Personal Portfolio
+
+Live site: **[roushankhalid.github.io](https://roushankhalid.github.io/)**
+
+Personal portfolio of **Sk. Roushan Khalid** — AI & Software Engineer at **KPCloud** and Co-Founder (Strategy) at **UniRide** (a BitStream product).
+
+## Highlights
+
+- **Zero-Framework Static Build:** Semantic HTML5, custom CSS3 design system (`Warm White #F7F8F5` + `Forest Green #243C35`), and vanilla JavaScript.
+- **Responsive Design:** Tuned across desktop, tablet, and mobile viewports (`1180px`, `1024px`, `960px`, `768px`, `640px`, `430px`).
+- **Search & Social SEO:** Includes `ProfilePage`, `Person`, and `WebSite` JSON-LD structured data, Open Graph & Twitter Cards, `canonical`, `robots.txt`, and `sitemap.xml`.
+- **Local Dev Server:** Includes `server.js` (Node.js) and `serve.bat` for local testing.
+
+## Project Structure
+
+```text
+├── index.html          # Main portfolio page & structured data
+├── contact/            # Dedicated contact route
+├── admin.html          # Local portfolio data editor
+├── assets/
+│   ├── css/            # Master stylesheet & admin styles
+│   ├── js/             # Navigation, clipboard toast, and interactions
+│   ├── images/         # Portrait & transparent PNG section illustrations
+│   └── icons/          # Multi-resolution favicons
+├── robots.txt          # Crawler directives
+├── sitemap.xml         # Public URL sitemap
+├── site.webmanifest    # Web app manifest
+├── server.js           # Local Node.js dev server (port 3000)
+└── serve.bat           # Quick local server launcher (Windows)
+```
+
+## Run Locally
+
+Using Node.js:
+
+```bash
+node server.js
+```
+
+Or on Windows, double-click `serve.bat` and open **http://localhost:3000/**.
+
+## Connect
+
+- **GitHub:** [github.com/RoushanKhalid](https://github.com/RoushanKhalid)
+- **LinkedIn:** [linkedin.com/in/sk-roushan-khalid](https://linkedin.com/in/sk-roushan-khalid)
+- **Email:** skroushankhalid.17@gmail.com
