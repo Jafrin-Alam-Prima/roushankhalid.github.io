@@ -488,6 +488,40 @@
   }
 
   /* ===========================
+     SUBTLE GREEN CURSOR GLOW
+  =========================== */
+  function initCursorGlow() {
+    if (!window.matchMedia('(pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const root = document.documentElement;
+    let rafPending = false;
+    let clientX = 0;
+    let clientY = 0;
+
+    function updateGlow() {
+      rafPending = false;
+      root.style.setProperty('--cursor-x', `${clientX}px`);
+      root.style.setProperty('--cursor-y', `${clientY}px`);
+      root.style.setProperty('--cursor-opacity', '1');
+    }
+
+    document.addEventListener('pointermove', (e) => {
+      if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
+      clientX = e.clientX;
+      clientY = e.clientY;
+      if (!rafPending) {
+        rafPending = true;
+        window.requestAnimationFrame(updateGlow);
+      }
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', () => {
+      root.style.setProperty('--cursor-opacity', '0');
+    }, { passive: true });
+  }
+
+  /* ===========================
      INITIALIZE ON DOM READY
   =========================== */
   function init() {
@@ -500,6 +534,7 @@
     initScrollAnimations();
     initHeroParticles();
     initRandomGlobe();
+    initCursorGlow();
   }
 
   if (document.readyState === 'loading') {
