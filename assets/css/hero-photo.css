@@ -1,0 +1,128 @@
+/* Hero with the stage photo.
+   The photo is the background of the hero's right side and fades softly into the page.
+   Nothing is laid over the photo; name, role and status sit above the headline.
+   Photo colour: change hero--tone-natural on the hero section to hero--tone-bw or hero--tone-forest. */
+
+.hero-bg-photo {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 56vw;
+  z-index: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--forest-deep);
+  pointer-events: none;
+}
+
+/* zoomed a little: keeps his face in the upper third and the photographer's mark (bottom left) out of view */
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 78% 18%;
+  transform: scale(1.12);
+  transform-origin: 70% 30%;
+}
+
+/* soft edges: cream from the left and from the bottom, so there is no hard line */
+.hero-bg-fade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    linear-gradient(90deg, var(--bg-warm) 0%, rgba(247, 248, 245, 0.92) 16%, rgba(247, 248, 245, 0.55) 32%, rgba(247, 248, 245, 0) 54%),
+    linear-gradient(0deg, var(--bg-warm) 0%, rgba(247, 248, 245, 0.85) 12%, rgba(247, 248, 245, 0) 34%);
+}
+
+/* other photo colours */
+.hero--tone-bw .hero-bg-img {
+  filter: grayscale(1) contrast(1.06);
+}
+
+.hero--tone-forest .hero-bg-photo {
+  background: #DDE8DA;
+}
+.hero--tone-forest .hero-bg-img {
+  filter: grayscale(1) contrast(1.12);
+  mix-blend-mode: multiply;
+}
+.hero--tone-forest .hero-bg-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: #1A3A31;
+  mix-blend-mode: lighten;
+}
+
+/* name, role and status above the headline */
+.hero-id {
+  width: auto;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.4rem;
+  padding-top: 0;
+  animation: hero-fade-up 0.5s var(--ease) both;
+  animation-delay: 0.04s;
+}
+
+.hero-id-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.hero-id .hero-stage-name {
+  font-size: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-id { animation: none; }
+}
+
+@media (max-width: 1024px) {
+  .hero-bg-photo { width: 60vw; }
+}
+
+/* phones and tablets: the photo becomes a band at the top, fading into the page,
+   with the headline below */
+@media (max-width: 960px) {
+  .hero--photo-bg {
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 0;
+  }
+  /* the light background wash goes over the photo band too, so its lower edge blends in */
+  .hero--photo-bg::before {
+    z-index: 1;
+  }
+  .hero-bg-photo {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: clamp(380px, 100vw, 600px);
+    flex: none;
+  }
+  .hero-bg-img {
+    object-position: 72% 0;
+    transform: scale(1.45);
+    transform-origin: 69% 28%;
+  }
+  .hero-id {
+    order: 1;
+    justify-self: start;
+  }
+  .hero-bg-fade {
+    background: linear-gradient(0deg, var(--bg-warm) 0%, rgba(247, 248, 245, 0.85) 14%, rgba(247, 248, 245, 0) 40%);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-id .hero-stage-name { font-size: 1.3rem; }
+}

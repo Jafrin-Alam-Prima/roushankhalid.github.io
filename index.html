@@ -131,7 +131,7 @@
   <!-- Main Stylesheet -->
   <link rel="preload" as="image" href="assets/images/stage-campaignflow.jpg" />
   <link rel="stylesheet" href="assets/css/style.css?v=105" />
-  <link rel="stylesheet" href="assets/css/v5.css" />
+  <link rel="stylesheet" href="assets/css/hero-photo.css" />
 </head>
 
 <body>
@@ -153,9 +153,10 @@
         </div>
 
         <ul class="nav-links" id="navLinks" role="menubar">
-          <li role="none"><a href="#domains" class="nav-link" role="menuitem">Domains</a></li>
+          <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+          <li role="none"><a href="#trajectory" class="nav-link" role="menuitem">Trajectory</a></li>
           <li role="none"><a href="#expertise" class="nav-link" role="menuitem">Expertise</a></li>
-          <li role="none"><a href="#trajectory" class="nav-link" role="menuitem">Experience</a></li>
+          <li role="none"><a href="#impact" class="nav-link" role="menuitem">Impact</a></li>
           <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
         </ul>
 
@@ -273,172 +274,95 @@
     </section>
 
     <!-- ===========================
-         02. DOMAINS
+         02. PERSPECTIVE & PHILOSOPHY
     ============================ -->
-    <section class="section" id="domains">
+    <section class="section" id="about">
       <div class="container-content">
         <div class="section-header">
-          <span class="section-tag">Domains</span>
-          <h2 class="section-headline">Industries I work across.</h2>
-          <p class="section-sub">The fields I have built software and AI for, at work, in research and in my own startup.</p>
+          <span class="section-tag">About Me</span>
+          <h2 class="section-headline">Good products need engineering and clear thinking.</h2>
+          <p class="section-sub">Turning ideas and AI capabilities into reliable software that people can actually use.
+          </p>
         </div>
 
-        <ul class="domain-grid">
-          <li class="domain-card"><span class="domain-name">GeoTech</span><span class="domain-text">Maps, GIS and GeoAI</span></li>
-          <li class="domain-card"><span class="domain-name">AgriTech</span><span class="domain-text">Farm and field systems</span></li>
-          <li class="domain-card"><span class="domain-name">AI / ML</span><span class="domain-text">Applied AI in real products</span></li>
-          <li class="domain-card"><span class="domain-name">Cloud</span><span class="domain-text">Hosting, deployment and ops</span></li>
-          <li class="domain-card"><span class="domain-name">Data Eng</span><span class="domain-text">Data pipelines</span></li>
-          <li class="domain-card"><span class="domain-name">SaaS</span><span class="domain-text">Business web apps</span></li>
-          <li class="domain-card"><span class="domain-name">HealthTech</span><span class="domain-text">Health systems</span></li>
-          <li class="domain-card"><span class="domain-name">MarTech</span><span class="domain-text">Marketing and growth tools</span></li>
-          <li class="domain-card"><span class="domain-name">Mobility</span><span class="domain-text">Ride-sharing</span></li>
-          <li class="domain-card"><span class="domain-name">EduTech</span><span class="domain-text">Education systems</span></li>
-        </ul>
-      </div>
-    </section>
+        <div class="about-serial-flow">
 
-    <!-- ===========================
-         03. CORE EXPERTISE
-    ============================ -->
-    <section class="section" id="expertise">
-      <div class="container-content">
-        <div class="section-header section-header-split">
-          <div>
-            <span class="section-tag">What I Build</span>
-            <h2 class="section-headline">From product ideas to working software.</h2>
-            <p class="section-sub">Four areas I work in, for teams that are hiring and for clients who need software built.</p>
-          </div>
-          <img src="assets/images/slider-1-forest.png" alt="AI and software systems neural illustration"
-            class="section-header-art" loading="lazy" decoding="async" />
-        </div>
+          <!-- Serial 1: Narrative & Philosophy Card (Full Width) -->
+          <div class="about-narrative-card">
+            <div class="about-narrative-layout">
+              <div class="about-narrative-body">
+                <p>
+                  I build software meant to hold up in production, spanning backend APIs, web and mobile apps, cloud
+                  infrastructure, data pipelines, and AI workflows.
+                </p>
+                <p>
+                  I work across <strong>software engineering</strong>, <strong>product development</strong>, and
+                  <strong>applied AI/ML</strong>, taking ideas from early validation and system design through to
+                  shipping.
+                </p>
+                <p>
+                  My engineering approach stays practical: understand the user's problem clearly, keep the codebase
+                  clean and maintainable, and ship features that work reliably.
+                </p>
+                <div class="about-quote-callout">
+                  &ldquo;Good software is simple, reliable, and built for real people.&rdquo;
+                </div>
+                <div class="about-mini-grid">
+                  <div class="about-mini-card">
+                    <div class="about-mini-label">Software &amp; Systems</div>
+                    <div class="about-mini-text">Backend APIs, full-stack apps, databases, and data flows.</div>
+                  </div>
+                  <div class="about-mini-card">
+                    <div class="about-mini-label">Cloud, Infra &amp; AI</div>
+                    <div class="about-mini-text">Cloud infrastructure, job queues, document search, and vision.</div>
+                  </div>
+                  <div class="about-mini-card">
+                    <div class="about-mini-label">Product &amp; Research</div>
+                    <div class="about-mini-text">User discovery, rapid prototypes, testing, and model checks.</div>
+                  </div>
+                </div>
+              </div>
 
-        <div class="expertise-grid">
-
-          <!-- Discipline 1 -->
-          <div class="expertise-card">
-            <div class="expertise-card-top">
-              <span class="expertise-num">01. Software &amp; Full-Stack</span>
-              <h3 class="expertise-title">Software &amp; App Systems</h3>
-              <p class="expertise-desc">
-                Building backend services, REST APIs, web &amp; mobile apps, databases, and integrations.
-              </p>
-            </div>
-            <div class="expertise-tags-wrap">
-              <div class="expertise-tags-label">Core Capabilities</div>
-              <div class="expertise-tags">
-                <span class="expertise-tag">Python &amp; FastAPI</span>
-                <span class="expertise-tag">PostgreSQL &amp; Redis</span>
-                <span class="expertise-tag">REST APIs</span>
-                <span class="expertise-tag">Offline-Capable Apps</span>
+              <div class="about-visual-panel">
+                <div class="about-visual-caption">
+                  <span class="about-visual-dot"></span>
+                  <span>AI &bull; SOFTWARE &bull; PRODUCT</span>
+                </div>
+                <div class="about-snapshot-list">
+                  <div class="about-snapshot-item">
+                    <span class="snapshot-key">Current Roles</span>
+                    <span class="snapshot-val">AI &amp; Software Engineer, KPCloud &middot; Full-Time<br />Co-Founder (Strategy), UniRide &middot; Part-Time</span>
+                  </div>
+                  <div class="about-snapshot-item">
+                    <span class="snapshot-key">Industries</span>
+                    <span class="snapshot-val">GeoTech (GIS), AgriTech, Mobility, MarTech, Applied AI, and SaaS</span>
+                  </div>
+                  <div class="about-snapshot-item">
+                    <span class="snapshot-key">Education</span>
+                    <span class="snapshot-val">BSc in Software Engineering (3.64 CGPA)</span>
+                  </div>
+                  <div class="about-snapshot-item">
+                    <span class="snapshot-key">Core Areas</span>
+                    <span class="snapshot-val">AI systems, full-stack apps, and cloud infra</span>
+                  </div>
+                </div>
               </div>
             </div>
-            <div class="expertise-deliverable">
-              <span class="deliverable-label">In Practice</span>
-              <p class="deliverable-text">Production APIs, web &amp; mobile apps, and offline sync workflows.</p>
+
+            <div class="about-tenets-bar">
+              <div class="about-tenet-item">Clean Engineering</div>
+              <div class="about-tenet-item">User-First Thinking</div>
+              <div class="about-tenet-item">Reliable Systems</div>
+              <div class="about-tenet-item">Practical AI/ML</div>
             </div>
           </div>
 
-          <!-- Discipline 2 -->
-          <div class="expertise-card">
-            <div class="expertise-card-top">
-              <span class="expertise-num">02. Cloud, Infra &amp; Data</span>
-              <h3 class="expertise-title">Cloud, Infra &amp; Pipelines</h3>
-              <p class="expertise-desc">
-                Setting up cloud infrastructure, containers, async queues, and data workflows.
-              </p>
-            </div>
-            <div class="expertise-tags-wrap">
-              <div class="expertise-tags-label">Core Capabilities</div>
-              <div class="expertise-tags">
-                <span class="expertise-tag">Docker &amp; K8s</span>
-                <span class="expertise-tag">AWS &amp; Cloud Infra</span>
-                <span class="expertise-tag">CI/CD Pipelines</span>
-                <span class="expertise-tag">Celery &amp; Queues</span>
-                <span class="expertise-tag">System Reliability</span>
-              </div>
-            </div>
-            <div class="expertise-deliverable">
-              <span class="deliverable-label">In Practice</span>
-              <p class="deliverable-text">Containerized services, automated deployments, and scalable cloud
-                infrastructure.
-              </p>
-            </div>
-          </div>
-
-          <!-- Discipline 3 -->
-          <div class="expertise-card">
-            <div class="expertise-card-top">
-              <span class="expertise-num">03. Applied AI &amp; ML</span>
-              <h3 class="expertise-title">AI, ML &amp; Automation</h3>
-              <p class="expertise-desc">
-                Building AI features for document search, task automation, and computer vision.
-              </p>
-            </div>
-            <div class="expertise-tags-wrap">
-              <div class="expertise-tags-label">Core Capabilities</div>
-              <div class="expertise-tags">
-                <span class="expertise-tag">LLMs &amp; Retrieval (RAG)</span>
-                <span class="expertise-tag">Task Agents</span>
-                <span class="expertise-tag">Vector Search</span>
-                <span class="expertise-tag">Computer Vision</span>
-                <span class="expertise-tag">Output Validation</span>
-              </div>
-            </div>
-            <div class="expertise-deliverable">
-              <span class="deliverable-label">In Practice</span>
-              <p class="deliverable-text">Document Q&amp;A, vision diagnostics, and automated verification tools.</p>
-            </div>
-          </div>
-
-          <!-- Discipline 4 -->
-          <div class="expertise-card">
-            <div class="expertise-card-top">
-              <span class="expertise-num">04. Product &amp; Research</span>
-              <h3 class="expertise-title">Product R&amp;D &amp; Analysis</h3>
-              <p class="expertise-desc">
-                Validating user problems, building quick prototypes, and testing model behavior.
-              </p>
-            </div>
-            <div class="expertise-tags-wrap">
-              <div class="expertise-tags-label">Core Capabilities</div>
-              <div class="expertise-tags">
-                <span class="expertise-tag">ICP &amp; Validation</span>
-                <span class="expertise-tag">Rapid Prototyping</span>
-                <span class="expertise-tag">GTM Strategy</span>
-                <span class="expertise-tag">Explainable AI (XAI)</span>
-                <span class="expertise-tag">Benchmarking</span>
-              </div>
-            </div>
-            <div class="expertise-deliverable">
-              <span class="deliverable-label">In Practice</span>
-              <p class="deliverable-text">AgriTech, GeoTech, and SaaS MVPs, plus model benchmarking and audits.</p>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="v5-cta">
-          <div>
-            <div class="v5-cta-title">Have a project in mind?</div>
-            <p class="v5-cta-text">Tell me what you need built. I usually reply within a few hours.</p>
-          </div>
-          <div class="v5-cta-actions">
-            <a href="https://wa.me/8801760535087?text=Hi%20Khalid%2C%20I%20have%20a%20software%20project%20I%27d%20like%20to%20discuss%20with%20you."
-              target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" /></svg>
-              <span>Discuss on WhatsApp</span>
-            </a>
-            <a href="mailto:skroushankhalid.17@gmail.com?subject=Project%20inquiry" class="btn btn-secondary">
-              <span>Email Me</span>
-            </a>
-          </div>
         </div>
       </div>
     </section>
 
     <!-- ===========================
-         04. TRAJECTORY & HONORS
+         03. TRAJECTORY & HONORS
          EQUAL-HEIGHT MATCHING COLUMNS
     ============================ -->
     <section class="section section-alt" id="trajectory">
@@ -685,6 +609,243 @@
     </section>
 
     <!-- ===========================
+         04. CORE EXPERTISE
+    ============================ -->
+    <section class="section" id="expertise">
+      <div class="container-content">
+        <div class="section-header section-header-split">
+          <div>
+            <span class="section-tag">Core Skills</span>
+            <h2 class="section-headline">From product ideas to working software.</h2>
+            <p class="section-sub">Four main areas I work across to build complete, useful, and reliable products.</p>
+          </div>
+          <img src="assets/images/slider-1-forest.png" alt="AI and software systems neural illustration"
+            class="section-header-art" loading="lazy" decoding="async" />
+        </div>
+
+        <div class="expertise-grid">
+
+          <!-- Discipline 1 -->
+          <div class="expertise-card">
+            <div class="expertise-card-top">
+              <span class="expertise-num">01. Software &amp; Full-Stack</span>
+              <h3 class="expertise-title">Software &amp; App Systems</h3>
+              <p class="expertise-desc">
+                Building backend services, REST APIs, web &amp; mobile apps, databases, and integrations.
+              </p>
+            </div>
+            <div class="expertise-tags-wrap">
+              <div class="expertise-tags-label">Core Capabilities</div>
+              <div class="expertise-tags">
+                <span class="expertise-tag">Python &amp; FastAPI</span>
+                <span class="expertise-tag">PostgreSQL &amp; Redis</span>
+                <span class="expertise-tag">REST APIs</span>
+                <span class="expertise-tag">Offline-Capable Apps</span>
+              </div>
+            </div>
+            <div class="expertise-deliverable">
+              <span class="deliverable-label">In Practice</span>
+              <p class="deliverable-text">Production APIs, web &amp; mobile apps, and offline sync workflows.</p>
+            </div>
+          </div>
+
+          <!-- Discipline 2 -->
+          <div class="expertise-card">
+            <div class="expertise-card-top">
+              <span class="expertise-num">02. Cloud, Infra &amp; Data</span>
+              <h3 class="expertise-title">Cloud, Infra &amp; Pipelines</h3>
+              <p class="expertise-desc">
+                Setting up cloud infrastructure, containers, async queues, and data workflows.
+              </p>
+            </div>
+            <div class="expertise-tags-wrap">
+              <div class="expertise-tags-label">Core Capabilities</div>
+              <div class="expertise-tags">
+                <span class="expertise-tag">Docker &amp; K8s</span>
+                <span class="expertise-tag">AWS &amp; Cloud Infra</span>
+                <span class="expertise-tag">CI/CD Pipelines</span>
+                <span class="expertise-tag">Celery &amp; Queues</span>
+                <span class="expertise-tag">System Reliability</span>
+              </div>
+            </div>
+            <div class="expertise-deliverable">
+              <span class="deliverable-label">In Practice</span>
+              <p class="deliverable-text">Containerized services, automated deployments, and scalable cloud
+                infrastructure.
+              </p>
+            </div>
+          </div>
+
+          <!-- Discipline 3 -->
+          <div class="expertise-card">
+            <div class="expertise-card-top">
+              <span class="expertise-num">03. Applied AI &amp; ML</span>
+              <h3 class="expertise-title">AI, ML &amp; Automation</h3>
+              <p class="expertise-desc">
+                Building AI features for document search, task automation, and computer vision.
+              </p>
+            </div>
+            <div class="expertise-tags-wrap">
+              <div class="expertise-tags-label">Core Capabilities</div>
+              <div class="expertise-tags">
+                <span class="expertise-tag">LLMs &amp; Retrieval (RAG)</span>
+                <span class="expertise-tag">Task Agents</span>
+                <span class="expertise-tag">Vector Search</span>
+                <span class="expertise-tag">Computer Vision</span>
+                <span class="expertise-tag">Output Validation</span>
+              </div>
+            </div>
+            <div class="expertise-deliverable">
+              <span class="deliverable-label">In Practice</span>
+              <p class="deliverable-text">Document Q&amp;A, vision diagnostics, and automated verification tools.</p>
+            </div>
+          </div>
+
+          <!-- Discipline 4 -->
+          <div class="expertise-card">
+            <div class="expertise-card-top">
+              <span class="expertise-num">04. Product &amp; Research</span>
+              <h3 class="expertise-title">Product R&amp;D &amp; Analysis</h3>
+              <p class="expertise-desc">
+                Validating user problems, building quick prototypes, and testing model behavior.
+              </p>
+            </div>
+            <div class="expertise-tags-wrap">
+              <div class="expertise-tags-label">Core Capabilities</div>
+              <div class="expertise-tags">
+                <span class="expertise-tag">ICP &amp; Validation</span>
+                <span class="expertise-tag">Rapid Prototyping</span>
+                <span class="expertise-tag">GTM Strategy</span>
+                <span class="expertise-tag">Explainable AI (XAI)</span>
+                <span class="expertise-tag">Benchmarking</span>
+              </div>
+            </div>
+            <div class="expertise-deliverable">
+              <span class="deliverable-label">In Practice</span>
+              <p class="deliverable-text">AgriTech, GeoTech, and SaaS MVPs, plus model benchmarking and audits.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         05. IMPACT & CONTRIBUTIONS
+         HIGH-DENSITY EDITORIAL GRID
+    ============================ -->
+    <section class="section section-alt" id="impact">
+      <div class="container-content">
+        <div class="section-header section-header-split">
+          <div>
+            <span class="section-tag">Impact &amp; Work</span>
+            <h2 class="section-headline">Real-world work across software, products, and AI.</h2>
+            <p class="section-sub">Practical systems built for real users, production backends, and international
+              research
+              teams.</p>
+          </div>
+          <img src="assets/images/systems-cloud-forest.png"
+            alt="Distributed cloud infrastructure and API systems illustration" class="section-header-art"
+            loading="lazy" decoding="async" />
+        </div>
+
+        <div class="impact-editorial-grid">
+
+          <!-- Theme 1 -->
+          <div class="impact-card-block">
+            <div class="impact-col-meta">
+              <span class="impact-tag">01. Backend &amp; Cloud</span>
+              <h3 class="impact-row-title">APIs &amp; Cloud Infrastructure</h3>
+            </div>
+            <div class="impact-col-body">
+              <p>
+                Designing <strong>backend services</strong>, async job queues, and <strong>clean database
+                  schemas</strong> built for cloud deployment.
+              </p>
+              <div class="impact-deliverable-strip">
+                <span class="deliverable-tag">Examples:</span>
+                <span>FastAPI services, Celery/Redis queues, and Dockerized deployments</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Theme 2 -->
+          <div class="impact-card-block">
+            <div class="impact-col-meta">
+              <span class="impact-tag">02. Product &amp; Field Systems</span>
+              <h3 class="impact-row-title">Field &amp; Offline Software</h3>
+            </div>
+            <div class="impact-col-body">
+              <p>
+                Building software for field constraints, including <strong>offline sync</strong>, <strong>vision
+                  diagnostics</strong>, and <strong>automated verification</strong>.
+              </p>
+              <div class="impact-deliverable-strip">
+                <span class="deliverable-tag">Examples:</span>
+                <span>Offline field sync, document scanning, and diagnostics</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Theme 3 -->
+          <div class="impact-card-block">
+            <div class="impact-col-meta">
+              <span class="impact-tag">03. Applied AI</span>
+              <h3 class="impact-row-title">Practical AI &amp; Decisions</h3>
+            </div>
+            <div class="impact-col-body">
+              <p>
+                Shipping AI features that retrieve <strong>accurate context</strong>, run multi-step tasks, and
+                <strong>verify outputs</strong>.
+              </p>
+              <div class="impact-deliverable-strip">
+                <span class="deliverable-tag">Examples:</span>
+                <span>Document Q&amp;A, retrieval pipelines, and output checks</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Theme 4 -->
+          <div class="impact-card-block">
+            <div class="impact-col-meta">
+              <span class="impact-tag">04. Past Research (2025)</span>
+              <h3 class="impact-row-title">Multilingual AI Research</h3>
+            </div>
+            <div class="impact-col-body">
+              <p>
+                Conducted cross-lingual AI research on <strong>Bangla and Portuguese</strong> models alongside
+                <strong>University of Porto</strong> researchers.
+              </p>
+              <div class="impact-deliverable-strip">
+                <span class="deliverable-tag">Examples:</span>
+                <span>Cross-lingual benchmarks on Bangla and Portuguese datasets</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Theme 5 -->
+          <div class="impact-card-block">
+            <div class="impact-col-meta">
+              <span class="impact-tag">05. Community &amp; Startups</span>
+              <h3 class="impact-row-title">Teamwork &amp; Leadership</h3>
+            </div>
+            <div class="impact-col-body">
+              <p>
+                Joined <strong>startup accelerator programs</strong>, led student tech clubs, and <strong>mentored
+                  peers</strong> through hackathons.
+              </p>
+              <div class="impact-deliverable-strip">
+                <span class="deliverable-tag">Examples:</span>
+                <span>Technical workshops, hackathons, and peer engineering mentorship</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
          06. DIRECT CONTACT
     ============================ -->
     <section class="contact-section" id="contact">
@@ -702,7 +863,7 @@
             </p>
 
             <div class="contact-quote-badge">
-              Open to Full-Time Roles &amp; Client Projects
+              Open to Full-Time Roles &amp; Engineering Collaborations
             </div>
 
             <div class="contact-channels-matrix">
@@ -770,9 +931,8 @@
               <select id="contactSubject" class="form-control" required>
                 <option value="" disabled selected>Select a topic...</option>
                 <option value="Software / Product Engineering Role">Software / Product Engineering Role</option>
-                <option value="Build an App or Website">Build an App or Website</option>
-                <option value="Add AI or Automation to My Business">Add AI or Automation to My Business</option>
-                <option value="Backend & Cloud Setup">Backend &amp; Cloud Setup</option>
+                <option value="Backend & API Development">Backend &amp; API Development</option>
+                <option value="Applied AI / ML Engineering">Applied AI / ML Engineering</option>
                 <option value="Research Collaboration">Research Collaboration</option>
                 <option value="Other Inquiries">Other Inquiries</option>
               </select>
