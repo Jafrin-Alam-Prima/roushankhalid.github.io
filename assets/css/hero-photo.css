@@ -1,14 +1,15 @@
 /* Hero with the stage photo.
-   The photo is the background of the hero's right side and fades softly into the page.
+   The photo is the background of the hero's left side, mirrored so he faces the text,
+   and fades softly into the page. The text sits in the right-hand column.
    Nothing is laid over the photo; name, role and status sit above the headline.
    Photo colour: change hero--tone-natural on the hero section to hero--tone-bw or hero--tone-forest. */
 
 .hero-bg-photo {
   position: absolute;
   top: 0;
-  right: 0;
+  left: 0;
   bottom: 0;
-  width: 56vw;
+  width: 46vw;
   z-index: 0;
   overflow: hidden;
   isolation: isolate;
@@ -16,7 +17,7 @@
   pointer-events: none;
 }
 
-/* his face stays in the upper third whatever the screen shape */
+/* his face stays in the upper third whatever the screen shape; mirrored so he looks towards the text */
 .hero-bg-img {
   position: absolute;
   inset: 0;
@@ -24,15 +25,16 @@
   height: 100%;
   object-fit: cover;
   object-position: 70% 20%;
+  transform: scaleX(-1);
 }
 
-/* soft edges: cream from the left and from the bottom, so there is no hard line */
+/* soft edges: cream from the right and from the bottom, so there is no hard line */
 .hero-bg-fade {
   position: absolute;
   inset: 0;
   z-index: 2;
   background:
-    linear-gradient(90deg, var(--bg-warm) 0%, rgba(247, 248, 245, 0.92) 16%, rgba(247, 248, 245, 0.55) 32%, rgba(247, 248, 245, 0) 54%),
+    linear-gradient(270deg, var(--bg-warm) 0%, rgba(247, 248, 245, 0.92) 16%, rgba(247, 248, 245, 0.55) 32%, rgba(247, 248, 245, 0) 54%),
     linear-gradient(0deg, var(--bg-warm) 0%, rgba(247, 248, 245, 0.85) 12%, rgba(247, 248, 245, 0) 34%);
 }
 
@@ -82,8 +84,34 @@
   .hero-id { animation: none; }
 }
 
-@media (max-width: 1024px) {
-  .hero-bg-photo { width: 60vw; }
+/* laptops and up: photo column on the left, text column on the right */
+@media (min-width: 961px) {
+  .hero--photo-bg {
+    --hero-gap: clamp(1.5rem, 3vw, 2.5rem);
+  }
+  .hero--photo-bg .hero-layout {
+    grid-template-columns: 0.82fr 1.3fr;
+  }
+  .hero--photo-bg .hero-content {
+    grid-column: 2;
+  }
+  /* Current Focus lines up under the text, so it never sits on the photo */
+  .hero--photo-bg .hero-focus-strip {
+    width: auto;
+    margin-left: calc((100% - var(--hero-gap)) * 0.82 / 2.12 + var(--hero-gap));
+    justify-content: flex-start;
+  }
+  /* the four focus tags as two even rows instead of three and one */
+  .hero--photo-bg .hero-focus-tags {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+  }
+}
+
+@media (min-width: 961px) and (max-width: 1024px) {
+  .hero--photo-bg {
+    --hero-gap: 2rem;
+  }
 }
 
 /* phones and tablets: the photo becomes a band at the top, fading into the page,
@@ -101,7 +129,7 @@
   .hero-bg-photo {
     position: relative;
     top: auto;
-    right: auto;
+    left: auto;
     bottom: auto;
     width: 100%;
     height: clamp(380px, 100vw, 600px);
@@ -109,8 +137,8 @@
   }
   .hero-bg-img {
     object-position: 70% 0;
-    transform: scale(1.2);
-    transform-origin: 70% 20%;
+    transform: scale(-1.2, 1.2);
+    transform-origin: 52% 20%;
   }
   .hero-id {
     order: 1;
